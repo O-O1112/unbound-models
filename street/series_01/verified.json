@@ -1,0 +1,802 @@
+{
+  "01_Signal": {
+    "name": "紅綠燈",
+    "category": "交通號誌",
+    "triangles": [
+      19872,
+      2792,
+      388
+    ],
+    "parts": [
+      "Amber",
+      "Green",
+      "Housing",
+      "Post",
+      "Red"
+    ],
+    "bounds": [
+      0.568,
+      0.764,
+      3.334
+    ],
+    "boxes": 2
+  },
+  "02_Crossing": {
+    "name": "行人號誌",
+    "category": "交通號誌",
+    "triangles": [
+      5320,
+      1224,
+      412
+    ],
+    "parts": [
+      "Button",
+      "Case",
+      "Display",
+      "Post"
+    ],
+    "bounds": [
+      0.721,
+      0.67,
+      2.822
+    ],
+    "boxes": 2
+  },
+  "03_Countdown": {
+    "name": "倒數號誌",
+    "category": "交通號誌",
+    "triangles": [
+      4920,
+      856,
+      176
+    ],
+    "parts": [
+      "Case",
+      "Display",
+      "Post"
+    ],
+    "bounds": [
+      0.721,
+      0.67,
+      2.822
+    ],
+    "boxes": 2
+  },
+  "04_Control": {
+    "name": "交通控制箱",
+    "category": "交通號誌",
+    "triangles": [
+      5648,
+      1152,
+      132
+    ],
+    "parts": [
+      "Badge",
+      "Base",
+      "Door1",
+      "Door-1"
+    ],
+    "bounds": [
+      1.047,
+      0.78,
+      1.66
+    ],
+    "boxes": 1
+  },
+  "05_Limit": {
+    "name": "限速牌",
+    "category": "道路標誌",
+    "triangles": [
+      7932,
+      1556,
+      428
+    ],
+    "parts": [
+      "Board",
+      "Support"
+    ],
+    "bounds": [
+      0.882,
+      0.237,
+      3.072
+    ],
+    "boxes": 2
+  },
+  "06_Stop": {
+    "name": "停止牌",
+    "category": "道路標誌",
+    "triangles": [
+      5164,
+      932,
+      380
+    ],
+    "parts": [
+      "Board",
+      "Support"
+    ],
+    "bounds": [
+      0.815,
+      0.237,
+      3.038
+    ],
+    "boxes": 2
+  },
+  "07_OneWay": {
+    "name": "禁止進入",
+    "category": "道路標誌",
+    "triangles": [
+      6856,
+      1216,
+      248
+    ],
+    "parts": [
+      "Board",
+      "Support"
+    ],
+    "bounds": [
+      0.882,
+      0.237,
+      3.072
+    ],
+    "boxes": 2
+  },
+  "08_Wayfinding": {
+    "name": "方向指示牌",
+    "category": "道路標誌",
+    "triangles": [
+      5580,
+      1636,
+      1116
+    ],
+    "parts": [
+      "Board",
+      "Support"
+    ],
+    "bounds": [
+      1.439,
+      0.204,
+      2.916
+    ],
+    "boxes": 3
+  },
+  "09_Overhead": {
+    "name": "高速公路指示牌",
+    "category": "道路標誌",
+    "triangles": [
+      9548,
+      2780,
+      1932
+    ],
+    "parts": [
+      "Panel",
+      "Support"
+    ],
+    "bounds": [
+      7.364,
+      0.556,
+      6.535
+    ],
+    "boxes": 3
+  },
+  "10_Works": {
+    "name": "施工警告牌",
+    "category": "道路標誌",
+    "triangles": [
+      4840,
+      804,
+      260
+    ],
+    "parts": [
+      "Board",
+      "Support"
+    ],
+    "bounds": [
+      1.163,
+      0.265,
+      3.213
+    ],
+    "boxes": 2
+  },
+  "11_Lantern": {
+    "name": "市區路燈",
+    "category": "道路照明",
+    "triangles": [
+      6288,
+      1248,
+      204
+    ],
+    "parts": [
+      "Arm1",
+      "Lamp1",
+      "Shaft"
+    ],
+    "bounds": [
+      1.948,
+      0.475,
+      5.291
+    ],
+    "boxes": 3
+  },
+  "12_Twin": {
+    "name": "雙臂路燈",
+    "category": "道路照明",
+    "triangles": [
+      8964,
+      1956,
+      324
+    ],
+    "parts": [
+      "Arm1",
+      "Arm-1",
+      "Lamp1",
+      "Lamp-1",
+      "Shaft"
+    ],
+    "bounds": [
+      4.535,
+      0.475,
+      6.622
+    ],
+    "boxes": 5
+  },
+  "13_Express": {
+    "name": "高速公路燈",
+    "category": "道路照明",
+    "triangles": [
+      6428,
+      1308,
+      232
+    ],
+    "parts": [
+      "Arm1",
+      "Lamp1",
+      "Shaft"
+    ],
+    "bounds": [
+      3.801,
+      0.475,
+      8.972
+    ],
+    "boxes": 3
+  },
+  "14_Heritage": {
+    "name": "老式街燈",
+    "category": "道路照明",
+    "triangles": [
+      9192,
+      2016,
+      480
+    ],
+    "parts": [
+      "Lantern",
+      "Shaft"
+    ],
+    "bounds": [
+      0.717,
+      0.826,
+      4.026
+    ],
+    "boxes": 2
+  },
+  "15_Hydrant": {
+    "name": "消防栓",
+    "category": "公共設施",
+    "triangles": [
+      10916,
+      1992,
+      440
+    ],
+    "parts": [
+      "Barrel",
+      "Cap1",
+      "Cap-1",
+      "Crown",
+      "Outlet"
+    ],
+    "bounds": [
+      0.716,
+      0.566,
+      1.01
+    ],
+    "boxes": 3
+  },
+  "16_Post": {
+    "name": "郵筒",
+    "category": "公共設施",
+    "triangles": [
+      5916,
+      1212,
+      196
+    ],
+    "parts": [
+      "Base",
+      "Door",
+      "Flap"
+    ],
+    "bounds": [
+      0.729,
+      0.617,
+      1.763
+    ],
+    "boxes": 2
+  },
+  "17_Phone": {
+    "name": "公用電話亭",
+    "category": "公共設施",
+    "triangles": [
+      9380,
+      2532,
+      368
+    ],
+    "parts": [
+      "Booth",
+      "Phone",
+      "Window1",
+      "Window-1"
+    ],
+    "bounds": [
+      1.252,
+      1.297,
+      2.507
+    ],
+    "boxes": 5
+  },
+  "18_BusStop": {
+    "name": "公車站",
+    "category": "公共設施",
+    "triangles": [
+      9414,
+      2394,
+      172
+    ],
+    "parts": [
+      "Column",
+      "Stop",
+      "Timetable"
+    ],
+    "bounds": [
+      0.826,
+      0.287,
+      3.061
+    ],
+    "boxes": 3
+  },
+  "19_Shelter": {
+    "name": "候車亭",
+    "category": "公共設施",
+    "triangles": [
+      9602,
+      2546,
+      396
+    ],
+    "parts": [
+      "Back",
+      "Canopy",
+      "Feet",
+      "RearGlass0",
+      "RearGlass1",
+      "RearGlass2",
+      "Seat",
+      "Side1",
+      "Side-1",
+      "Structure"
+    ],
+    "bounds": [
+      4.417,
+      2.043,
+      2.586
+    ],
+    "boxes": 8
+  },
+  "20_Bench": {
+    "name": "公共長椅",
+    "category": "公共設施",
+    "triangles": [
+      4504,
+      784,
+      168
+    ],
+    "parts": [
+      "Back",
+      "Feet",
+      "Seat"
+    ],
+    "bounds": [
+      1.869,
+      0.495,
+      0.95
+    ],
+    "boxes": 4
+  },
+  "21_Bin": {
+    "name": "垃圾桶",
+    "category": "環境清潔",
+    "triangles": [
+      7372,
+      1324,
+      260
+    ],
+    "parts": [
+      "Bin",
+      "Lid"
+    ],
+    "bounds": [
+      0.84,
+      0.84,
+      1.062
+    ],
+    "boxes": 1
+  },
+  "22_Recycling": {
+    "name": "回收桶",
+    "category": "環境清潔",
+    "triangles": [
+      4488,
+      1560,
+      188
+    ],
+    "parts": [
+      "Bin",
+      "Lid"
+    ],
+    "bounds": [
+      0.794,
+      0.851,
+      1.118
+    ],
+    "boxes": 1
+  },
+  "23_Dumpster": {
+    "name": "大型垃圾箱",
+    "category": "環境清潔",
+    "triangles": [
+      7532,
+      1924,
+      268
+    ],
+    "parts": [
+      "Container",
+      "Cover1",
+      "Cover-1"
+    ],
+    "bounds": [
+      2.052,
+      1.266,
+      1.651
+    ],
+    "boxes": 1
+  },
+  "24_Bags": {
+    "name": "垃圾袋",
+    "category": "環境清潔",
+    "triangles": [
+      3240,
+      1128,
+      456
+    ],
+    "parts": [
+      "Sack0",
+      "Sack1",
+      "Sack2"
+    ],
+    "bounds": [
+      1.058,
+      0.83,
+      0.68
+    ],
+    "boxes": 3
+  },
+  "25_Manhole": {
+    "name": "人孔蓋",
+    "category": "環境清潔",
+    "triangles": [
+      12168,
+      1920,
+      328
+    ],
+    "parts": [
+      "Cover",
+      "Rim"
+    ],
+    "bounds": [
+      0.874,
+      0.874,
+      0.124
+    ],
+    "boxes": 1
+  },
+  "26_Drain": {
+    "name": "排水溝蓋",
+    "category": "環境清潔",
+    "triangles": [
+      4136,
+      968,
+      168
+    ],
+    "parts": [
+      "Grate",
+      "Rim"
+    ],
+    "bounds": [
+      1.208,
+      0.607,
+      0.132
+    ],
+    "boxes": 1
+  },
+  "27_Guardrail": {
+    "name": "金屬護欄",
+    "category": "道路防護",
+    "triangles": [
+      4336,
+      616,
+      168
+    ],
+    "parts": [
+      "Rail",
+      "Supports"
+    ],
+    "bounds": [
+      3.99,
+      0.371,
+      0.925
+    ],
+    "boxes": 4
+  },
+  "28_Barrier": {
+    "name": "水泥護欄",
+    "category": "道路防護",
+    "triangles": [
+      4516,
+      1060,
+      292
+    ],
+    "parts": [
+      "Block",
+      "Chevron"
+    ],
+    "bounds": [
+      3.08,
+      0.722,
+      1.01
+    ],
+    "boxes": 2
+  },
+  "29_Bollard": {
+    "name": "防撞柱",
+    "category": "道路防護",
+    "triangles": [
+      5708,
+      868,
+      196
+    ],
+    "parts": [
+      "Sleeve",
+      "Stem"
+    ],
+    "bounds": [
+      0.366,
+      0.366,
+      1.023
+    ],
+    "boxes": 1
+  },
+  "30_Cone": {
+    "name": "交通錐",
+    "category": "道路防護",
+    "triangles": [
+      3048,
+      664,
+      152
+    ],
+    "parts": [
+      "Cone",
+      "Foot"
+    ],
+    "bounds": [
+      0.535,
+      0.535,
+      0.8
+    ],
+    "boxes": 4
+  },
+  "31_Barricade": {
+    "name": "拒馬",
+    "category": "道路防護",
+    "triangles": [
+      6800,
+      1552,
+      400
+    ],
+    "parts": [
+      "Legs",
+      "Striped panel"
+    ],
+    "bounds": [
+      2.046,
+      0.827,
+      1.16
+    ],
+    "boxes": 3
+  },
+  "32_Fence": {
+    "name": "鐵絲網圍欄",
+    "category": "道路防護",
+    "triangles": [
+      8560,
+      1520,
+      384
+    ],
+    "parts": [
+      "Frame",
+      "Mesh"
+    ],
+    "bounds": [
+      3.162,
+      0.204,
+      2.174
+    ],
+    "boxes": 3
+  },
+  "33_Pole": {
+    "name": "電線桿",
+    "category": "電力通訊",
+    "triangles": [
+      34472,
+      5512,
+      1228
+    ],
+    "parts": [
+      "Crossbar",
+      "Drum",
+      "Mast"
+    ],
+    "bounds": [
+      3.439,
+      0.806,
+      7.78
+    ],
+    "boxes": 4
+  },
+  "34_Transformer": {
+    "name": "變電箱",
+    "category": "電力通訊",
+    "triangles": [
+      13368,
+      3016,
+      132
+    ],
+    "parts": [
+      "Badge",
+      "Base",
+      "Door1",
+      "Door-1"
+    ],
+    "bounds": [
+      2.266,
+      1.406,
+      1.734
+    ],
+    "boxes": 1
+  },
+  "35_Cabinet": {
+    "name": "配電櫃",
+    "category": "電力通訊",
+    "triangles": [
+      5904,
+      1264,
+      132
+    ],
+    "parts": [
+      "Badge",
+      "Base",
+      "Door1",
+      "Door-1"
+    ],
+    "bounds": [
+      1.33,
+      0.747,
+      2.141
+    ],
+    "boxes": 1
+  },
+  "36_Antenna": {
+    "name": "通訊天線",
+    "category": "電力通訊",
+    "triangles": [
+      8092,
+      1804,
+      516
+    ],
+    "parts": [
+      "Dish",
+      "Mast",
+      "Panel0",
+      "Panel1",
+      "Panel2"
+    ],
+    "bounds": [
+      2.042,
+      1.304,
+      5.717
+    ],
+    "boxes": 5
+  },
+  "37_Vending": {
+    "name": "自動販賣機",
+    "category": "商業街景",
+    "triangles": [
+      36564,
+      8228,
+      828
+    ],
+    "parts": [
+      "Cabinet",
+      "Console",
+      "Face"
+    ],
+    "bounds": [
+      1.373,
+      1.071,
+      2.093
+    ],
+    "boxes": 1
+  },
+  "38_ATM": {
+    "name": "自動櫃員機",
+    "category": "商業街景",
+    "triangles": [
+      5524,
+      1532,
+      264
+    ],
+    "parts": [
+      "Console",
+      "Safe"
+    ],
+    "bounds": [
+      1.017,
+      1.193,
+      1.981
+    ],
+    "boxes": 1
+  },
+  "39_Billboard": {
+    "name": "廣告看板",
+    "category": "商業街景",
+    "triangles": [
+      8750,
+      2682,
+      212
+    ],
+    "parts": [
+      "Board",
+      "Column"
+    ],
+    "bounds": [
+      6.41,
+      1.345,
+      6.408
+    ],
+    "boxes": 2
+  },
+  "40_Meter": {
+    "name": "停車收費機",
+    "category": "商業街景",
+    "triangles": [
+      6112,
+      1344,
+      184
+    ],
+    "parts": [
+      "Head",
+      "Stem"
+    ],
+    "bounds": [
+      0.436,
+      0.389,
+      1.743
+    ],
+    "boxes": 2
+  }
+}
