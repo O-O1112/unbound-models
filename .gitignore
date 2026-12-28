@@ -7,8 +7,9 @@
 __pycache__/
 *.py[cod]
 
-# OS / editor temp files
+# OS / editor / GPU shader cache temp files
 .DS_Store
 Thumbs.db
+optix7cache.db
 *.tmp
 *.bak
