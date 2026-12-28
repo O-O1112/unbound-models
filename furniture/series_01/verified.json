@@ -1,0 +1,762 @@
+{
+  "01_Sofa": {
+    "name": "三人沙發",
+    "category": "客廳家具",
+    "triangles": [
+      3772,
+      1004,
+      244
+    ],
+    "parts": [
+      "Cushions",
+      "Frame"
+    ],
+    "bounds": [
+      2.14,
+      0.84,
+      0.852
+    ],
+    "boxes": 1
+  },
+  "02_Armchair": {
+    "name": "單人扶手椅",
+    "category": "客廳家具",
+    "triangles": [
+      2456,
+      696,
+      184
+    ],
+    "parts": [
+      "Cushion",
+      "Frame"
+    ],
+    "bounds": [
+      0.78,
+      0.776,
+      0.833
+    ],
+    "boxes": 1
+  },
+  "03_CoffeeTable": {
+    "name": "木質茶幾",
+    "category": "客廳家具",
+    "triangles": [
+      2976,
+      696,
+      184
+    ],
+    "parts": [
+      "Base",
+      "Top"
+    ],
+    "bounds": [
+      1.2,
+      0.62,
+      0.505
+    ],
+    "boxes": 1
+  },
+  "04_TVStand": {
+    "name": "電視櫃與電視",
+    "category": "客廳家具",
+    "triangles": [
+      3584,
+      960,
+      256
+    ],
+    "parts": [
+      "Cabinet",
+      "TV"
+    ],
+    "bounds": [
+      1.68,
+      0.473,
+      1.36
+    ],
+    "boxes": 2
+  },
+  "05_FloorLamp": {
+    "name": "落地燈",
+    "category": "客廳家具",
+    "triangles": [
+      740,
+      264,
+      92
+    ],
+    "parts": [
+      "Shade",
+      "Stand"
+    ],
+    "bounds": [
+      0.48,
+      0.48,
+      1.69
+    ],
+    "boxes": 1
+  },
+  "06_DoubleBed": {
+    "name": "雙人床",
+    "category": "臥室家具",
+    "triangles": [
+      3020,
+      828,
+      196
+    ],
+    "parts": [
+      "Bedding",
+      "Frame"
+    ],
+    "bounds": [
+      1.76,
+      2.1,
+      1.16
+    ],
+    "boxes": 1
+  },
+  "07_Nightstand": {
+    "name": "床頭櫃與檯燈",
+    "category": "臥室家具",
+    "triangles": [
+      3240,
+      1016,
+      280
+    ],
+    "parts": [
+      "Body",
+      "Lamp"
+    ],
+    "bounds": [
+      0.48,
+      0.435,
+      0.94
+    ],
+    "boxes": 1
+  },
+  "08_Wardrobe": {
+    "name": "雙門衣櫃",
+    "category": "臥室家具",
+    "triangles": [
+      1316,
+      308,
+      84
+    ],
+    "parts": [
+      "Cabinet",
+      "Doors"
+    ],
+    "bounds": [
+      1.44,
+      0.629,
+      2.12
+    ],
+    "boxes": 1
+  },
+  "09_Dresser": {
+    "name": "三層斗櫃",
+    "category": "臥室家具",
+    "triangles": [
+      3396,
+      916,
+      244
+    ],
+    "parts": [
+      "Body",
+      "Drawers"
+    ],
+    "bounds": [
+      1.22,
+      0.52,
+      0.94
+    ],
+    "boxes": 1
+  },
+  "10_DeskChair": {
+    "name": "旋轉辦公椅",
+    "category": "臥室家具",
+    "triangles": [
+      4060,
+      1132,
+      300
+    ],
+    "parts": [
+      "Base",
+      "Seat"
+    ],
+    "bounds": [
+      0.657,
+      0.655,
+      1.057
+    ],
+    "boxes": 1
+  },
+  "11_Fridge": {
+    "name": "雙門冰箱",
+    "category": "廚房家電",
+    "triangles": [
+      1128,
+      264,
+      72
+    ],
+    "parts": [
+      "Cabinet",
+      "Doors"
+    ],
+    "bounds": [
+      0.84,
+      0.844,
+      1.84
+    ],
+    "boxes": 1
+  },
+  "12_Stove": {
+    "name": "瓦斯爐烤箱",
+    "category": "廚房家電",
+    "triangles": [
+      4924,
+      1516,
+      396
+    ],
+    "parts": [
+      "Body",
+      "OvenDoor"
+    ],
+    "bounds": [
+      0.76,
+      0.712,
+      1.03
+    ],
+    "boxes": 1
+  },
+  "13_KitchenCounter": {
+    "name": "廚房流理台",
+    "category": "廚房家電",
+    "triangles": [
+      1836,
+      460,
+      124
+    ],
+    "parts": [
+      "Cabinet",
+      "CounterTop"
+    ],
+    "bounds": [
+      1.6,
+      0.683,
+      1.143
+    ],
+    "boxes": 1
+  },
+  "14_Microwave": {
+    "name": "微波爐",
+    "category": "廚房家電",
+    "triangles": [
+      1936,
+      544,
+      144
+    ],
+    "parts": [
+      "Body",
+      "Door"
+    ],
+    "bounds": [
+      0.54,
+      0.43,
+      0.32
+    ],
+    "boxes": 1
+  },
+  "15_DiningTable": {
+    "name": "實木餐桌",
+    "category": "廚房家電",
+    "triangles": [
+      1892,
+      564,
+      148
+    ],
+    "parts": [
+      "Legs",
+      "TableTop"
+    ],
+    "bounds": [
+      1.8,
+      0.92,
+      0.77
+    ],
+    "boxes": 1
+  },
+  "16_DiningChair": {
+    "name": "餐椅",
+    "category": "餐廳休憩",
+    "triangles": [
+      2080,
+      608,
+      160
+    ],
+    "parts": [
+      "Frame",
+      "Seat"
+    ],
+    "bounds": [
+      0.462,
+      0.474,
+      0.921
+    ],
+    "boxes": 1
+  },
+  "17_BarStool": {
+    "name": "高腳吧台椅",
+    "category": "餐廳休憩",
+    "triangles": [
+      2412,
+      716,
+      188
+    ],
+    "parts": [
+      "Frame",
+      "Seat"
+    ],
+    "bounds": [
+      0.447,
+      0.447,
+      0.773
+    ],
+    "boxes": 1
+  },
+  "18_Sideboard": {
+    "name": "餐邊櫃",
+    "category": "餐廳休憩",
+    "triangles": [
+      3208,
+      872,
+      232
+    ],
+    "parts": [
+      "Body",
+      "Fronts"
+    ],
+    "bounds": [
+      1.64,
+      0.511,
+      0.849
+    ],
+    "boxes": 1
+  },
+  "19_Bookshelf": {
+    "name": "書櫃與書籍",
+    "category": "餐廳休憩",
+    "triangles": [
+      10528,
+      2464,
+      324
+    ],
+    "parts": [
+      "Books",
+      "Frame"
+    ],
+    "bounds": [
+      1.01,
+      0.35,
+      1.953
+    ],
+    "boxes": 1
+  },
+  "20_Rug": {
+    "name": "織紋地毯",
+    "category": "餐廳休憩",
+    "triangles": [
+      6956,
+      836,
+      108
+    ],
+    "parts": [
+      "Border",
+      "Mat"
+    ],
+    "bounds": [
+      2.5,
+      1.65,
+      0.026
+    ],
+    "boxes": 1
+  },
+  "21_Toilet": {
+    "name": "馬桶",
+    "category": "衛浴設備",
+    "triangles": [
+      1516,
+      476,
+      124
+    ],
+    "parts": [
+      "Bowl",
+      "Lid"
+    ],
+    "bounds": [
+      0.4,
+      0.64,
+      0.812
+    ],
+    "boxes": 1
+  },
+  "22_SinkVanity": {
+    "name": "洗手台浴櫃",
+    "category": "衛浴設備",
+    "triangles": [
+      1416,
+      392,
+      104
+    ],
+    "parts": [
+      "Cabinet",
+      "Mirror"
+    ],
+    "bounds": [
+      0.9,
+      0.54,
+      1.94
+    ],
+    "boxes": 1
+  },
+  "23_Bathtub": {
+    "name": "獨立浴缸",
+    "category": "衛浴設備",
+    "triangles": [
+      1228,
+      348,
+      92
+    ],
+    "parts": [
+      "Faucet",
+      "Tub"
+    ],
+    "bounds": [
+      1.692,
+      0.8,
+      0.905
+    ],
+    "boxes": 1
+  },
+  "24_ShowerStall": {
+    "name": "玻璃淋浴間",
+    "category": "衛浴設備",
+    "triangles": [
+      2168,
+      568,
+      152
+    ],
+    "parts": [
+      "Glass",
+      "Tray"
+    ],
+    "bounds": [
+      0.99,
+      1.005,
+      2.02
+    ],
+    "boxes": 1
+  },
+  "25_Washer": {
+    "name": "滾筒洗衣機",
+    "category": "衛浴設備",
+    "triangles": [
+      1372,
+      412,
+      108
+    ],
+    "parts": [
+      "Body",
+      "Door"
+    ],
+    "bounds": [
+      0.62,
+      0.642,
+      0.86
+    ],
+    "boxes": 1
+  },
+  "26_OfficeDesk": {
+    "name": "辦公桌",
+    "category": "辦公家具",
+    "triangles": [
+      1504,
+      352,
+      96
+    ],
+    "parts": [
+      "Frame",
+      "Top"
+    ],
+    "bounds": [
+      1.54,
+      0.74,
+      0.757
+    ],
+    "boxes": 1
+  },
+  "27_MonitorSet": {
+    "name": "雙螢幕電腦組",
+    "category": "辦公家具",
+    "triangles": [
+      1880,
+      440,
+      120
+    ],
+    "parts": [
+      "Peripherals",
+      "Screens"
+    ],
+    "bounds": [
+      1.195,
+      0.39,
+      0.488
+    ],
+    "boxes": 1
+  },
+  "28_FileCabinet": {
+    "name": "四層文件櫃",
+    "category": "辦公家具",
+    "triangles": [
+      2444,
+      572,
+      156
+    ],
+    "parts": [
+      "Cabinet",
+      "Drawers"
+    ],
+    "bounds": [
+      0.48,
+      0.654,
+      1.32
+    ],
+    "boxes": 1
+  },
+  "29_MeetingTable": {
+    "name": "會議長桌",
+    "category": "辦公家具",
+    "triangles": [
+      1316,
+      308,
+      84
+    ],
+    "parts": [
+      "Legs",
+      "Top"
+    ],
+    "bounds": [
+      2.6,
+      1.16,
+      0.771
+    ],
+    "boxes": 1
+  },
+  "30_Whiteboard": {
+    "name": "活動白板",
+    "category": "辦公家具",
+    "triangles": [
+      2832,
+      784,
+      208
+    ],
+    "parts": [
+      "Board",
+      "Frame"
+    ],
+    "bounds": [
+      1.496,
+      0.58,
+      1.803
+    ],
+    "boxes": 1
+  },
+  "31_StoreShelf": {
+    "name": "超市貨架",
+    "category": "商業設施",
+    "triangles": [
+      6204,
+      1100,
+      204
+    ],
+    "parts": [
+      "Goods",
+      "Rack"
+    ],
+    "bounds": [
+      1.32,
+      0.52,
+      1.8
+    ],
+    "boxes": 1
+  },
+  "32_CashRegister": {
+    "name": "收銀櫃台",
+    "category": "商業設施",
+    "triangles": [
+      1128,
+      264,
+      72
+    ],
+    "parts": [
+      "Counter",
+      "Register"
+    ],
+    "bounds": [
+      1.62,
+      0.7,
+      1.36
+    ],
+    "boxes": 1
+  },
+  "33_CoolerFridge": {
+    "name": "飲料冷藏櫃",
+    "category": "商業設施",
+    "triangles": [
+      8320,
+      2432,
+      192
+    ],
+    "parts": [
+      "Cabinet",
+      "GlassDoor"
+    ],
+    "bounds": [
+      1.06,
+      0.763,
+      2.04
+    ],
+    "boxes": 1
+  },
+  "34_CafeCounter": {
+    "name": "咖啡吧台",
+    "category": "商業設施",
+    "triangles": [
+      2356,
+      612,
+      164
+    ],
+    "parts": [
+      "Counter",
+      "Espresso"
+    ],
+    "bounds": [
+      2.08,
+      0.78,
+      1.4
+    ],
+    "boxes": 1
+  },
+  "35_BoothSeat": {
+    "name": "餐廳卡座",
+    "category": "商業設施",
+    "triangles": [
+      1836,
+      460,
+      124
+    ],
+    "parts": [
+      "Seats",
+      "Table"
+    ],
+    "bounds": [
+      2.04,
+      1.24,
+      1.05
+    ],
+    "boxes": 1
+  },
+  "36_PottedPlant": {
+    "name": "室內盆栽",
+    "category": "居家細節",
+    "triangles": [
+      1516,
+      644,
+      244
+    ],
+    "parts": [
+      "Foliage",
+      "Pot"
+    ],
+    "bounds": [
+      1.028,
+      0.956,
+      1.008
+    ],
+    "boxes": 1
+  },
+  "37_CeilingFan": {
+    "name": "吊扇燈",
+    "category": "居家細節",
+    "triangles": [
+      1956,
+      564,
+      164
+    ],
+    "parts": [
+      "Blades",
+      "Mount"
+    ],
+    "bounds": [
+      1.266,
+      1.331,
+      0.6
+    ],
+    "boxes": 1
+  },
+  "38_CardboardBoxes": {
+    "name": "堆疊紙箱組",
+    "category": "居家細節",
+    "triangles": [
+      1128,
+      264,
+      72
+    ],
+    "parts": [
+      "LowerBoxes",
+      "TopBox"
+    ],
+    "bounds": [
+      1.034,
+      0.552,
+      0.726
+    ],
+    "boxes": 1
+  },
+  "39_TrashBinIndoor": {
+    "name": "踏板垃圾桶",
+    "category": "居家細節",
+    "triangles": [
+      852,
+      260,
+      68
+    ],
+    "parts": [
+      "Body",
+      "Lid"
+    ],
+    "bounds": [
+      0.36,
+      0.4,
+      0.517
+    ],
+    "boxes": 1
+  },
+  "40_WallClock": {
+    "name": "掛鐘與掛畫",
+    "category": "居家細節",
+    "triangles": [
+      1792,
+      480,
+      128
+    ],
+    "parts": [
+      "Clock",
+      "Painting"
+    ],
+    "bounds": [
+      1.35,
+      0.068,
+      0.54
+    ],
+    "boxes": 2
+  }
+}

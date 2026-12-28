@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Unbound 第六批｜室內家具模型庫（40 款）</title>
+<style>
+  :root {
+    --bg: #171513;
+    --panel: #221f1c;
+    --card: #292521;
+    --line: #3d3731;
+    --text: #efeae3;
+    --muted: #a9a094;
+    --accent: #d4a165;
+    --accent-soft: #3d3022;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header { padding: 28px 32px 20px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: .02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 128px; }
+  .stat b { display: block; font-size: 18px; color: var(--accent); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    padding: 16px 32px; background: var(--panel); border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 10;
+  }
+  button, input {
+    background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 8px; padding: 7px 12px; font-size: 13px;
+  }
+  button { cursor: pointer; }
+  button.active { background: var(--accent-soft); border-color: var(--accent); color: #f6dec1; }
+  input { min-width: 200px; outline: none; }
+  .spacer { flex: 1; }
+  main {
+    padding: 24px 32px 48px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 18px;
+  }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #26221e; }
+  .body { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .title { font-size: 16px; font-weight: 600; }
+  .badge { font-size: 11px; color: #f0d7b8; background: var(--accent-soft); border: 1px solid #59442e; padding: 2px 8px; border-radius: 99px; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .links a {
+    font-size: 11px; color: var(--text); text-decoration: none;
+    background: #1d1a17; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .empty { padding: 48px; text-align: center; color: var(--muted); grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Project Unbound 第六批｜室內家具模型庫</h1>
+  <p class="sub">離線可瀏覽圖庫 · 含 8 大空間分類 40 款原創 3D 模型（Blender 5.2 Cycles AgX 渲染、三級 LOD、碰撞盒與內嵌法線貼圖）</p>
+  <div class="stats">
+    <div class="stat"><b>40</b><span>模型總數</span></div>
+    <div class="stat"><b>110,224</b><span>LOD0 總三角面</span></div>
+    <div class="stat"><b>28,396</b><span>LOD1 總三角面</span></div>
+    <div class="stat"><b>6,636</b><span>LOD2 總三角面 (-94.0%)</span></div>
+    <div class="stat"><b>80</b><span>獨立分件節點</span></div>
+    <div class="stat"><b>42</b><span>簡化碰撞盒</span></div>
+  </div>
+</header>
+<div class="controls">
+  <button class="cat active" data-cat="all">全部 (40)</button>
+  <button class="cat" data-cat="客廳家具">客廳家具</button><button class="cat" data-cat="臥室家具">臥室家具</button><button class="cat" data-cat="廚房家電">廚房家電</button><button class="cat" data-cat="餐廳休憩">餐廳休憩</button><button class="cat" data-cat="衛浴設備">衛浴設備</button><button class="cat" data-cat="辦公家具">辦公家具</button><button class="cat" data-cat="商業設施">商業設施</button><button class="cat" data-cat="居家細節">居家細節</button>
+  <span class="spacer"></span>
+  <input id="search" type="search" placeholder="搜尋名稱或編號...">
+  <button id="modeDay" class="active">日景</button>
+  <button id="modeNight">夜景</button>
+</div>
+<main id="grid"></main>
+<script>
+const ITEMS = [{"id": "01_Sofa", "name": "三人沙發", "category": "客廳家具", "tris": [3772, 1004, 244], "parts": ["Cushions", "Frame"], "bounds": [2.14, 0.84, 0.852], "boxes": 1}, {"id": "02_Armchair", "name": "單人扶手椅", "category": "客廳家具", "tris": [2456, 696, 184], "parts": ["Cushion", "Frame"], "bounds": [0.78, 0.776, 0.833], "boxes": 1}, {"id": "03_CoffeeTable", "name": "木質茶幾", "category": "客廳家具", "tris": [2976, 696, 184], "parts": ["Base", "Top"], "bounds": [1.2, 0.62, 0.505], "boxes": 1}, {"id": "04_TVStand", "name": "電視櫃與電視", "category": "客廳家具", "tris": [3584, 960, 256], "parts": ["Cabinet", "TV"], "bounds": [1.68, 0.473, 1.36], "boxes": 2}, {"id": "05_FloorLamp", "name": "落地燈", "category": "客廳家具", "tris": [740, 264, 92], "parts": ["Shade", "Stand"], "bounds": [0.48, 0.48, 1.69], "boxes": 1}, {"id": "06_DoubleBed", "name": "雙人床", "category": "臥室家具", "tris": [3020, 828, 196], "parts": ["Bedding", "Frame"], "bounds": [1.76, 2.1, 1.16], "boxes": 1}, {"id": "07_Nightstand", "name": "床頭櫃與檯燈", "category": "臥室家具", "tris": [3240, 1016, 280], "parts": ["Body", "Lamp"], "bounds": [0.48, 0.435, 0.94], "boxes": 1}, {"id": "08_Wardrobe", "name": "雙門衣櫃", "category": "臥室家具", "tris": [1316, 308, 84], "parts": ["Cabinet", "Doors"], "bounds": [1.44, 0.629, 2.12], "boxes": 1}, {"id": "09_Dresser", "name": "三層斗櫃", "category": "臥室家具", "tris": [3396, 916, 244], "parts": ["Body", "Drawers"], "bounds": [1.22, 0.52, 0.94], "boxes": 1}, {"id": "10_DeskChair", "name": "旋轉辦公椅", "category": "臥室家具", "tris": [4060, 1132, 300], "parts": ["Base", "Seat"], "bounds": [0.657, 0.655, 1.057], "boxes": 1}, {"id": "11_Fridge", "name": "雙門冰箱", "category": "廚房家電", "tris": [1128, 264, 72], "parts": ["Cabinet", "Doors"], "bounds": [0.84, 0.844, 1.84], "boxes": 1}, {"id": "12_Stove", "name": "瓦斯爐烤箱", "category": "廚房家電", "tris": [4924, 1516, 396], "parts": ["Body", "OvenDoor"], "bounds": [0.76, 0.712, 1.03], "boxes": 1}, {"id": "13_KitchenCounter", "name": "廚房流理台", "category": "廚房家電", "tris": [1836, 460, 124], "parts": ["Cabinet", "CounterTop"], "bounds": [1.6, 0.683, 1.143], "boxes": 1}, {"id": "14_Microwave", "name": "微波爐", "category": "廚房家電", "tris": [1936, 544, 144], "parts": ["Body", "Door"], "bounds": [0.54, 0.43, 0.32], "boxes": 1}, {"id": "15_DiningTable", "name": "實木餐桌", "category": "廚房家電", "tris": [1892, 564, 148], "parts": ["Legs", "TableTop"], "bounds": [1.8, 0.92, 0.77], "boxes": 1}, {"id": "16_DiningChair", "name": "餐椅", "category": "餐廳休憩", "tris": [2080, 608, 160], "parts": ["Frame", "Seat"], "bounds": [0.462, 0.474, 0.921], "boxes": 1}, {"id": "17_BarStool", "name": "高腳吧台椅", "category": "餐廳休憩", "tris": [2412, 716, 188], "parts": ["Frame", "Seat"], "bounds": [0.447, 0.447, 0.773], "boxes": 1}, {"id": "18_Sideboard", "name": "餐邊櫃", "category": "餐廳休憩", "tris": [3208, 872, 232], "parts": ["Body", "Fronts"], "bounds": [1.64, 0.511, 0.849], "boxes": 1}, {"id": "19_Bookshelf", "name": "書櫃與書籍", "category": "餐廳休憩", "tris": [10528, 2464, 324], "parts": ["Books", "Frame"], "bounds": [1.01, 0.35, 1.953], "boxes": 1}, {"id": "20_Rug", "name": "織紋地毯", "category": "餐廳休憩", "tris": [6956, 836, 108], "parts": ["Border", "Mat"], "bounds": [2.5, 1.65, 0.026], "boxes": 1}, {"id": "21_Toilet", "name": "馬桶", "category": "衛浴設備", "tris": [1516, 476, 124], "parts": ["Bowl", "Lid"], "bounds": [0.4, 0.64, 0.812], "boxes": 1}, {"id": "22_SinkVanity", "name": "洗手台浴櫃", "category": "衛浴設備", "tris": [1416, 392, 104], "parts": ["Cabinet", "Mirror"], "bounds": [0.9, 0.54, 1.94], "boxes": 1}, {"id": "23_Bathtub", "name": "獨立浴缸", "category": "衛浴設備", "tris": [1228, 348, 92], "parts": ["Faucet", "Tub"], "bounds": [1.692, 0.8, 0.905], "boxes": 1}, {"id": "24_ShowerStall", "name": "玻璃淋浴間", "category": "衛浴設備", "tris": [2168, 568, 152], "parts": ["Glass", "Tray"], "bounds": [0.99, 1.005, 2.02], "boxes": 1}, {"id": "25_Washer", "name": "滾筒洗衣機", "category": "衛浴設備", "tris": [1372, 412, 108], "parts": ["Body", "Door"], "bounds": [0.62, 0.642, 0.86], "boxes": 1}, {"id": "26_OfficeDesk", "name": "辦公桌", "category": "辦公家具", "tris": [1504, 352, 96], "parts": ["Frame", "Top"], "bounds": [1.54, 0.74, 0.757], "boxes": 1}, {"id": "27_MonitorSet", "name": "雙螢幕電腦組", "category": "辦公家具", "tris": [1880, 440, 120], "parts": ["Peripherals", "Screens"], "bounds": [1.195, 0.39, 0.488], "boxes": 1}, {"id": "28_FileCabinet", "name": "四層文件櫃", "category": "辦公家具", "tris": [2444, 572, 156], "parts": ["Cabinet", "Drawers"], "bounds": [0.48, 0.654, 1.32], "boxes": 1}, {"id": "29_MeetingTable", "name": "會議長桌", "category": "辦公家具", "tris": [1316, 308, 84], "parts": ["Legs", "Top"], "bounds": [2.6, 1.16, 0.771], "boxes": 1}, {"id": "30_Whiteboard", "name": "活動白板", "category": "辦公家具", "tris": [2832, 784, 208], "parts": ["Board", "Frame"], "bounds": [1.496, 0.58, 1.803], "boxes": 1}, {"id": "31_StoreShelf", "name": "超市貨架", "category": "商業設施", "tris": [6204, 1100, 204], "parts": ["Goods", "Rack"], "bounds": [1.32, 0.52, 1.8], "boxes": 1}, {"id": "32_CashRegister", "name": "收銀櫃台", "category": "商業設施", "tris": [1128, 264, 72], "parts": ["Counter", "Register"], "bounds": [1.62, 0.7, 1.36], "boxes": 1}, {"id": "33_CoolerFridge", "name": "飲料冷藏櫃", "category": "商業設施", "tris": [8320, 2432, 192], "parts": ["Cabinet", "GlassDoor"], "bounds": [1.06, 0.763, 2.04], "boxes": 1}, {"id": "34_CafeCounter", "name": "咖啡吧台", "category": "商業設施", "tris": [2356, 612, 164], "parts": ["Counter", "Espresso"], "bounds": [2.08, 0.78, 1.4], "boxes": 1}, {"id": "35_BoothSeat", "name": "餐廳卡座", "category": "商業設施", "tris": [1836, 460, 124], "parts": ["Seats", "Table"], "bounds": [2.04, 1.24, 1.05], "boxes": 1}, {"id": "36_PottedPlant", "name": "室內盆栽", "category": "居家細節", "tris": [1516, 644, 244], "parts": ["Foliage", "Pot"], "bounds": [1.028, 0.956, 1.008], "boxes": 1}, {"id": "37_CeilingFan", "name": "吊扇燈", "category": "居家細節", "tris": [1956, 564, 164], "parts": ["Blades", "Mount"], "bounds": [1.266, 1.331, 0.6], "boxes": 1}, {"id": "38_CardboardBoxes", "name": "堆疊紙箱組", "category": "居家細節", "tris": [1128, 264, 72], "parts": ["LowerBoxes", "TopBox"], "bounds": [1.034, 0.552, 0.726], "boxes": 1}, {"id": "39_TrashBinIndoor", "name": "踏板垃圾桶", "category": "居家細節", "tris": [852, 260, 68], "parts": ["Body", "Lid"], "bounds": [0.36, 0.4, 0.517], "boxes": 1}, {"id": "40_WallClock", "name": "掛鐘與掛畫", "category": "居家細節", "tris": [1792, 480, 128], "parts": ["Clock", "Painting"], "bounds": [1.35, 0.068, 0.54], "boxes": 2}];
+let curCat = 'all';
+let curMode = 'Day';
+let query = '';
+const grid = document.getElementById('grid');
+function render() {
+  const list = ITEMS.filter(x =>
+    (curCat === 'all' || x.category === curCat) &&
+    (!query || x.name.includes(query) || x.id.toLowerCase().includes(query))
+  );
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">找不到符合條件的模型。</div>';
+    return;
+  }
+  grid.innerHTML = list.map(x => (
+    '<article class="card">' +
+    '<img src="' + x.id + '/' + curMode + '.png" alt="' + x.name + '" loading="lazy">' +
+    '<div class="body">' +
+    '<div class="row">' +
+    '<div class="title">' + x.id.slice(0,2) + '｜' + x.name + '</div>' +
+    '<span class="badge">' + x.category + '</span>' +
+    '</div>' +
+    '<div class="meta">' + x.id + ' · 尺寸 ' + x.bounds[0] + ' × ' + x.bounds[1] + ' × ' + x.bounds[2] + ' m</div>' +
+    '<div class="meta">三角面：' + x.tris[0].toLocaleString() + ' / ' + x.tris[1].toLocaleString() + ' / ' + x.tris[2].toLocaleString() + '</div>' +
+    '<div class="meta">分件：' + x.parts.join(', ') + ' · 碰撞盒：' + x.boxes + '</div>' +
+    '<div class="links">' +
+    '<a href="' + x.id + '/' + x.id + '.blend">.blend</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD0.glb">LOD0</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD1.glb">LOD1</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD2.glb">LOD2</a>' +
+    '<a href="' + x.id + '/' + x.id + '_Collision.glb">COL</a>' +
+    '</div></div></article>'
+  )).join('');
+}
+document.querySelectorAll('.cat').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.cat').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  curCat = btn.dataset.cat;
+  render();
+});
+document.getElementById('search').oninput = e => { query = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('modeDay').onclick = () => {
+  curMode = 'Day';
+  document.getElementById('modeDay').classList.add('active');
+  document.getElementById('modeNight').classList.remove('active');
+  render();
+};
+document.getElementById('modeNight').onclick = () => {
+  curMode = 'Night';
+  document.getElementById('modeNight').classList.add('active');
+  document.getElementById('modeDay').classList.remove('active');
+  render();
+};
+render();
+</script>
+</body>
+</html>
