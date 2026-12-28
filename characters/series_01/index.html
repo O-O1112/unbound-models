@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Unbound 第七批｜人物模型庫（24 款）</title>
+<style>
+  :root {
+    --bg: #13161a;
+    --panel: #1b2026;
+    --card: #222830;
+    --line: #343d49;
+    --text: #e9edf2;
+    --muted: #98a4b3;
+    --accent: #6ea8d9;
+    --accent-soft: #223547;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  header { padding: 28px 32px 20px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: .02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 128px; }
+  .stat b { display: block; font-size: 18px; color: var(--accent); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 16px 32px; background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  button, input { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-size: 13px; }
+  button { cursor: pointer; }
+  button.active { background: var(--accent-soft); border-color: var(--accent); color: #d6eafc; }
+  input { min-width: 200px; outline: none; }
+  .spacer { flex: 1; }
+  main { padding: 24px 32px 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: #1e2329; }
+  .body { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .title { font-size: 16px; font-weight: 600; }
+  .badge { font-size: 11px; color: #c7e0f6; background: var(--accent-soft); border: 1px solid #355069; padding: 2px 8px; border-radius: 99px; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .links a { font-size: 11px; color: var(--text); text-decoration: none; background: #181c22; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; }
+  .links a:hover { border-color: var(--accent); }
+  .empty { padding: 48px; text-align: center; color: var(--muted); grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Project Unbound 第七批｜人物模型庫</h1>
+  <p class="sub">離線可瀏覽圖庫 · 含 6 大職業陣營 24 款原創人物與第一人稱戰術手臂（A-pose 分件、Blender 5.2 Cycles AgX、三級 LOD 與碰撞盒）</p>
+  <div class="stats">
+    <div class="stat"><b>24</b><span>模型總數</span></div>
+    <div class="stat"><b>68,492</b><span>LOD0 總三角面</span></div>
+    <div class="stat"><b>37,264</b><span>LOD1 總三角面</span></div>
+    <div class="stat"><b>22,360</b><span>LOD2 總三角面 (-67.4%)</span></div>
+    <div class="stat"><b>99</b><span>獨立分件節點</span></div>
+    <div class="stat"><b>24</b><span>簡化碰撞盒</span></div>
+  </div>
+</header>
+<div class="controls">
+  <button class="cat active" data-cat="all">全部 (24)</button>
+  <button class="cat" data-cat="一般市民">一般市民</button><button class="cat" data-cat="執法治安">執法治安</button><button class="cat" data-cat="緊急救難">緊急救難</button><button class="cat" data-cat="商業服務">商業服務</button><button class="cat" data-cat="勞動工業">勞動工業</button><button class="cat" data-cat="玩家特殊">玩家特殊</button>
+  <span class="spacer"></span>
+  <input id="search" type="search" placeholder="搜尋角色或編號...">
+  <button id="modeDay" class="active">日景</button>
+  <button id="modeNight">夜景</button>
+</div>
+<main id="grid"></main>
+<script>
+const ITEMS = [{"id": "01_CivilianMale", "name": "都會男市民", "category": "一般市民", "tris": [2568, 1408, 864], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.738, 0.293, 1.776], "boxes": 1}, {"id": "02_CivilianFemale", "name": "都會女市民", "category": "一般市民", "tris": [2676, 1452, 876], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.617, 0.294, 1.681], "boxes": 1}, {"id": "03_BusinessMan", "name": "西裝上班族男", "category": "一般市民", "tris": [2892, 1540, 900], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.778, 0.424, 1.794], "boxes": 1}, {"id": "04_BusinessWoman", "name": "西裝上班族女", "category": "一般市民", "tris": [2828, 1540, 932], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.653, 0.424, 1.705], "boxes": 1}, {"id": "05_Elderly", "name": "銀髮長者", "category": "一般市民", "tris": [2892, 1540, 900], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.694, 0.275, 1.67], "boxes": 1}, {"id": "06_Youth", "name": "年輕學生", "category": "一般市民", "tris": [2784, 1496, 888], "parts": ["Arms", "Gear", "Head", "Legs", "Torso"], "bounds": [0.687, 0.418, 1.652], "boxes": 1}, {"id": "07_PoliceOfficer", "name": "巡邏警察", "category": "執法治安", "tris": [3152, 1672, 952], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.746, 0.296, 1.794], "boxes": 1}, {"id": "08_TacticalUnit", "name": "特勤執法員", "category": "執法治安", "tris": [3376, 1800, 1048], "parts": ["Arms", "Gear", "Head", "Legs", "Torso"], "bounds": [0.844, 0.466, 1.839], "boxes": 1}, {"id": "09_Detective", "name": "便衣刑警", "category": "執法治安", "tris": [2900, 1552, 920], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.738, 0.305, 1.776], "boxes": 1}, {"id": "10_SecurityGuard", "name": "保安人員", "category": "執法治安", "tris": [2988, 1604, 940], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.738, 0.293, 1.776], "boxes": 1}, {"id": "11_Firefighter", "name": "消防員", "category": "緊急救難", "tris": [3144, 1752, 1064], "parts": ["Arms", "Gear", "Head", "Legs", "Torso"], "bounds": [0.844, 0.474, 1.852], "boxes": 1}, {"id": "12_Paramedic", "name": "救護員", "category": "緊急救難", "tris": [3264, 1776, 1056], "parts": ["Arms", "Gear", "Head", "Legs", "Torso"], "bounds": [0.731, 0.445, 1.759], "boxes": 1}, {"id": "13_Doctor", "name": "醫師", "category": "緊急救難", "tris": [3140, 1696, 1008], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.738, 0.305, 1.776], "boxes": 1}, {"id": "14_Nurse", "name": "護理師", "category": "緊急救難", "tris": [2696, 1472, 896], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.617, 0.314, 1.688], "boxes": 1}, {"id": "15_ShopClerk", "name": "商店店員", "category": "商業服務", "tris": [2892, 1540, 900], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.716, 0.284, 1.723], "boxes": 1}, {"id": "16_Chef", "name": "餐廳廚師", "category": "商業服務", "tris": [2940, 1620, 988], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.746, 0.3, 1.95], "boxes": 1}, {"id": "17_Barista", "name": "咖啡師", "category": "商業服務", "tris": [2956, 1604, 964], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.623, 0.342, 1.705], "boxes": 1}, {"id": "18_DeliveryDriver", "name": "宅配員", "category": "商業服務", "tris": [2804, 1516, 908], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.842, 0.388, 1.776], "boxes": 1}, {"id": "19_ConstructionWorker", "name": "建築工人", "category": "勞動工業", "tris": [3288, 1800, 1080], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.835, 0.339, 1.824], "boxes": 1}, {"id": "20_Mechanic", "name": "汽車技師", "category": "勞動工業", "tris": [2912, 1560, 920], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.738, 0.293, 1.776], "boxes": 1}, {"id": "21_DockWorker", "name": "倉儲碼頭工", "category": "勞動工業", "tris": [2664, 1472, 904], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.835, 0.31, 1.819], "boxes": 1}, {"id": "22_PlayerFullBody", "name": "玩家全身", "category": "玩家特殊", "tris": [2972, 1588, 932], "parts": ["Arms", "Gear", "Head", "Legs", "Torso"], "bounds": [0.738, 0.45, 1.776], "boxes": 1}, {"id": "23_PlayerFPSArms", "name": "玩家第一人稱手臂", "category": "玩家特殊", "tris": [1032, 756, 596], "parts": ["LeftArm", "RightArm"], "bounds": [0.792, 0.66, 0.166], "boxes": 1}, {"id": "24_StreetRival", "name": "街頭幫派成員", "category": "玩家特殊", "tris": [2732, 1508, 924], "parts": ["Arms", "Head", "Legs", "Torso"], "bounds": [0.731, 0.29, 1.766], "boxes": 1}];
+let curCat = 'all';
+let curMode = 'Day';
+let query = '';
+const grid = document.getElementById('grid');
+function render() {
+  const list = ITEMS.filter(x =>
+    (curCat === 'all' || x.category === curCat) &&
+    (!query || x.name.includes(query) || x.id.toLowerCase().includes(query))
+  );
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">找不到符合條件的模型。</div>';
+    return;
+  }
+  grid.innerHTML = list.map(x => (
+    '<article class="card">' +
+    '<img src="' + x.id + '/' + curMode + '.png" alt="' + x.name + '" loading="lazy">' +
+    '<div class="body">' +
+    '<div class="row">' +
+    '<div class="title">' + x.id.slice(0,2) + '｜' + x.name + '</div>' +
+    '<span class="badge">' + x.category + '</span>' +
+    '</div>' +
+    '<div class="meta">' + x.id + ' · 尺寸 ' + x.bounds[0] + ' × ' + x.bounds[1] + ' × ' + x.bounds[2] + ' m</div>' +
+    '<div class="meta">三角面：' + x.tris[0].toLocaleString() + ' / ' + x.tris[1].toLocaleString() + ' / ' + x.tris[2].toLocaleString() + '</div>' +
+    '<div class="meta">分件：' + x.parts.join(', ') + ' · 碰撞盒：' + x.boxes + '</div>' +
+    '<div class="links">' +
+    '<a href="' + x.id + '/' + x.id + '.blend">.blend</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD0.glb">LOD0</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD1.glb">LOD1</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD2.glb">LOD2</a>' +
+    '<a href="' + x.id + '/' + x.id + '_Collision.glb">COL</a>' +
+    '</div></div></article>'
+  )).join('');
+}
+document.querySelectorAll('.cat').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.cat').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  curCat = btn.dataset.cat;
+  render();
+});
+document.getElementById('search').oninput = e => { query = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('modeDay').onclick = () => {
+  curMode = 'Day';
+  document.getElementById('modeDay').classList.add('active');
+  document.getElementById('modeNight').classList.remove('active');
+  render();
+};
+document.getElementById('modeNight').onclick = () => {
+  curMode = 'Night';
+  document.getElementById('modeNight').classList.add('active');
+  document.getElementById('modeDay').classList.remove('active');
+  render();
+};
+render();
+</script>
+</body>
+</html>

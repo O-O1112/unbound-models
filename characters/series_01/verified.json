@@ -1,0 +1,509 @@
+{
+  "01_CivilianMale": {
+    "name": "都會男市民",
+    "category": "一般市民",
+    "triangles": [
+      2568,
+      1408,
+      864
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.293,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "02_CivilianFemale": {
+    "name": "都會女市民",
+    "category": "一般市民",
+    "triangles": [
+      2676,
+      1452,
+      876
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.617,
+      0.294,
+      1.681
+    ],
+    "boxes": 1
+  },
+  "03_BusinessMan": {
+    "name": "西裝上班族男",
+    "category": "一般市民",
+    "triangles": [
+      2892,
+      1540,
+      900
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.778,
+      0.424,
+      1.794
+    ],
+    "boxes": 1
+  },
+  "04_BusinessWoman": {
+    "name": "西裝上班族女",
+    "category": "一般市民",
+    "triangles": [
+      2828,
+      1540,
+      932
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.653,
+      0.424,
+      1.705
+    ],
+    "boxes": 1
+  },
+  "05_Elderly": {
+    "name": "銀髮長者",
+    "category": "一般市民",
+    "triangles": [
+      2892,
+      1540,
+      900
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.694,
+      0.275,
+      1.67
+    ],
+    "boxes": 1
+  },
+  "06_Youth": {
+    "name": "年輕學生",
+    "category": "一般市民",
+    "triangles": [
+      2784,
+      1496,
+      888
+    ],
+    "parts": [
+      "Arms",
+      "Gear",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.687,
+      0.418,
+      1.652
+    ],
+    "boxes": 1
+  },
+  "07_PoliceOfficer": {
+    "name": "巡邏警察",
+    "category": "執法治安",
+    "triangles": [
+      3152,
+      1672,
+      952
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.746,
+      0.296,
+      1.794
+    ],
+    "boxes": 1
+  },
+  "08_TacticalUnit": {
+    "name": "特勤執法員",
+    "category": "執法治安",
+    "triangles": [
+      3376,
+      1800,
+      1048
+    ],
+    "parts": [
+      "Arms",
+      "Gear",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.844,
+      0.466,
+      1.839
+    ],
+    "boxes": 1
+  },
+  "09_Detective": {
+    "name": "便衣刑警",
+    "category": "執法治安",
+    "triangles": [
+      2900,
+      1552,
+      920
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.305,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "10_SecurityGuard": {
+    "name": "保安人員",
+    "category": "執法治安",
+    "triangles": [
+      2988,
+      1604,
+      940
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.293,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "11_Firefighter": {
+    "name": "消防員",
+    "category": "緊急救難",
+    "triangles": [
+      3144,
+      1752,
+      1064
+    ],
+    "parts": [
+      "Arms",
+      "Gear",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.844,
+      0.474,
+      1.852
+    ],
+    "boxes": 1
+  },
+  "12_Paramedic": {
+    "name": "救護員",
+    "category": "緊急救難",
+    "triangles": [
+      3264,
+      1776,
+      1056
+    ],
+    "parts": [
+      "Arms",
+      "Gear",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.731,
+      0.445,
+      1.759
+    ],
+    "boxes": 1
+  },
+  "13_Doctor": {
+    "name": "醫師",
+    "category": "緊急救難",
+    "triangles": [
+      3140,
+      1696,
+      1008
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.305,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "14_Nurse": {
+    "name": "護理師",
+    "category": "緊急救難",
+    "triangles": [
+      2696,
+      1472,
+      896
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.617,
+      0.314,
+      1.688
+    ],
+    "boxes": 1
+  },
+  "15_ShopClerk": {
+    "name": "商店店員",
+    "category": "商業服務",
+    "triangles": [
+      2892,
+      1540,
+      900
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.716,
+      0.284,
+      1.723
+    ],
+    "boxes": 1
+  },
+  "16_Chef": {
+    "name": "餐廳廚師",
+    "category": "商業服務",
+    "triangles": [
+      2940,
+      1620,
+      988
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.746,
+      0.3,
+      1.95
+    ],
+    "boxes": 1
+  },
+  "17_Barista": {
+    "name": "咖啡師",
+    "category": "商業服務",
+    "triangles": [
+      2956,
+      1604,
+      964
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.623,
+      0.342,
+      1.705
+    ],
+    "boxes": 1
+  },
+  "18_DeliveryDriver": {
+    "name": "宅配員",
+    "category": "商業服務",
+    "triangles": [
+      2804,
+      1516,
+      908
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.842,
+      0.388,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "19_ConstructionWorker": {
+    "name": "建築工人",
+    "category": "勞動工業",
+    "triangles": [
+      3288,
+      1800,
+      1080
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.835,
+      0.339,
+      1.824
+    ],
+    "boxes": 1
+  },
+  "20_Mechanic": {
+    "name": "汽車技師",
+    "category": "勞動工業",
+    "triangles": [
+      2912,
+      1560,
+      920
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.293,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "21_DockWorker": {
+    "name": "倉儲碼頭工",
+    "category": "勞動工業",
+    "triangles": [
+      2664,
+      1472,
+      904
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.835,
+      0.31,
+      1.819
+    ],
+    "boxes": 1
+  },
+  "22_PlayerFullBody": {
+    "name": "玩家全身",
+    "category": "玩家特殊",
+    "triangles": [
+      2972,
+      1588,
+      932
+    ],
+    "parts": [
+      "Arms",
+      "Gear",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.738,
+      0.45,
+      1.776
+    ],
+    "boxes": 1
+  },
+  "23_PlayerFPSArms": {
+    "name": "玩家第一人稱手臂",
+    "category": "玩家特殊",
+    "triangles": [
+      1032,
+      756,
+      596
+    ],
+    "parts": [
+      "LeftArm",
+      "RightArm"
+    ],
+    "bounds": [
+      0.792,
+      0.66,
+      0.166
+    ],
+    "boxes": 1
+  },
+  "24_StreetRival": {
+    "name": "街頭幫派成員",
+    "category": "玩家特殊",
+    "triangles": [
+      2732,
+      1508,
+      924
+    ],
+    "parts": [
+      "Arms",
+      "Head",
+      "Legs",
+      "Torso"
+    ],
+    "bounds": [
+      0.731,
+      0.29,
+      1.766
+    ],
+    "boxes": 1
+  }
+}
