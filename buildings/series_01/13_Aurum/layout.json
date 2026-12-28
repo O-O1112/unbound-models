@@ -1,0 +1,11 @@
+{
+  "name": "銀行",
+  "floors": 3,
+  "height": 4.12,
+  "width": 19.85,
+  "depth": 15,
+  "entrance": 0.0,
+  "stair": 10.469999999999999,
+  "shaft": true,
+  "colliders": 567
+}

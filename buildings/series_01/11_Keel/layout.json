@@ -1,0 +1,11 @@
+{
+  "name": "辦公大樓",
+  "floors": 8,
+  "height": 3.78,
+  "width": 20.6,
+  "depth": 16,
+  "entrance": 0.0,
+  "stair": 11.469999999999999,
+  "shaft": true,
+  "colliders": 1535
+}

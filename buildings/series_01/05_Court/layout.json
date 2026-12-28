@@ -1,0 +1,11 @@
+{
+  "name": "公寓",
+  "floors": 6,
+  "height": 3.34,
+  "width": 16.8,
+  "depth": 14,
+  "entrance": 0.0,
+  "stair": 9.469999999999999,
+  "shaft": true,
+  "colliders": 1099
+}

@@ -1,0 +1,11 @@
+{
+  "name": "工廠",
+  "floors": 2,
+  "height": 4.36,
+  "width": 24.75,
+  "depth": 21,
+  "entrance": 0.0,
+  "stair": 16.47,
+  "shaft": false,
+  "colliders": 308
+}

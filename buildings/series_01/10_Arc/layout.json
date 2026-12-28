@@ -1,0 +1,11 @@
+{
+  "name": "購物中心",
+  "floors": 4,
+  "height": 4.16,
+  "width": 31.150000000000002,
+  "depth": 23,
+  "entrance": 0.0,
+  "stair": 18.47,
+  "shaft": true,
+  "colliders": 891
+}

@@ -1,0 +1,11 @@
+{
+  "name": "老舊民宅",
+  "floors": 1,
+  "height": 3.45,
+  "width": 10.26,
+  "depth": 10.8,
+  "entrance": 0.0,
+  "stair": 6.2700000000000005,
+  "shaft": false,
+  "colliders": 146
+}

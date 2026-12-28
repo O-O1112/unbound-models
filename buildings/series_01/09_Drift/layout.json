@@ -1,0 +1,11 @@
+{
+  "name": "咖啡廳",
+  "floors": 2,
+  "height": 3.52,
+  "width": 11.82,
+  "depth": 11.5,
+  "entrance": 0.0,
+  "stair": 6.97,
+  "shaft": false,
+  "colliders": 260
+}

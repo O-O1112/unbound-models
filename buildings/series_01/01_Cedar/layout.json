@@ -1,0 +1,11 @@
+{
+  "name": "獨棟住宅",
+  "floors": 2,
+  "height": 3.35,
+  "width": 10.95,
+  "depth": 11,
+  "entrance": 0.0,
+  "stair": 6.47,
+  "shaft": false,
+  "colliders": 254
+}

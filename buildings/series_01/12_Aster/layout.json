@@ -1,0 +1,11 @@
+{
+  "name": "摩天大樓",
+  "floors": 24,
+  "height": 3.7,
+  "width": 24.64,
+  "depth": 20,
+  "entrance": 0.0,
+  "stair": 15.469999999999999,
+  "shaft": true,
+  "colliders": 5671
+}

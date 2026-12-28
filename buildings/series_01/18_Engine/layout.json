@@ -1,0 +1,11 @@
+{
+  "name": "消防局",
+  "floors": 2,
+  "height": 4.3,
+  "width": 22.7,
+  "depth": 17,
+  "entrance": 0.0,
+  "stair": 12.469999999999999,
+  "shaft": false,
+  "colliders": 300
+}

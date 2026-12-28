@@ -1,0 +1,11 @@
+{
+  "name": "餐廳",
+  "floors": 2,
+  "height": 3.57,
+  "width": 15.2,
+  "depth": 13,
+  "entrance": 0.0,
+  "stair": 8.469999999999999,
+  "shaft": false,
+  "colliders": 332
+}

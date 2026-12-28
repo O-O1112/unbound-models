@@ -1,0 +1,11 @@
+{
+  "name": "超市",
+  "floors": 1,
+  "height": 4.28,
+  "width": 27.02,
+  "depth": 20,
+  "entrance": 0.0,
+  "stair": 15.469999999999999,
+  "shaft": false,
+  "colliders": 236
+}

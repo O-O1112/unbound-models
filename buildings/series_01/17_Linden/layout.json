@@ -1,0 +1,11 @@
+{
+  "name": "醫院",
+  "floors": 7,
+  "height": 3.94,
+  "width": 28.490000000000002,
+  "depth": 21,
+  "entrance": 0.0,
+  "stair": 16.47,
+  "shaft": true,
+  "colliders": 1659
+}

@@ -1,0 +1,11 @@
+{
+  "name": "透天厝",
+  "floors": 4,
+  "height": 3.32,
+  "width": 8.25,
+  "depth": 13,
+  "entrance": 0.0,
+  "stair": 8.469999999999999,
+  "shaft": true,
+  "colliders": 621
+}

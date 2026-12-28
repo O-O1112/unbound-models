@@ -1,0 +1,11 @@
+{
+  "name": "豪宅",
+  "floors": 3,
+  "height": 3.72,
+  "width": 21.25,
+  "depth": 15,
+  "entrance": 0.0,
+  "stair": 10.469999999999999,
+  "shaft": false,
+  "colliders": 601
+}

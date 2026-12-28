@@ -1,0 +1,11 @@
+{
+  "name": "停車大樓",
+  "floors": 5,
+  "height": 3.48,
+  "width": 30.800000000000004,
+  "depth": 23,
+  "entrance": 0.0,
+  "stair": 18.47,
+  "shaft": true,
+  "colliders": 1479
+}

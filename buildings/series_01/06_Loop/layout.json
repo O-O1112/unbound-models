@@ -1,0 +1,11 @@
+{
+  "name": "便利商店",
+  "floors": 1,
+  "height": 3.94,
+  "width": 15.5,
+  "depth": 12,
+  "entrance": 0.0,
+  "stair": 7.47,
+  "shaft": false,
+  "colliders": 172
+}

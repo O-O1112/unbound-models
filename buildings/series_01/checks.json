@@ -1,0 +1,202 @@
+{
+  "01_Cedar": {
+    "triangles": [
+      6512,
+      3164,
+      728
+    ],
+    "parts": 87,
+    "boxes": 254,
+    "walkSamples": 118
+  },
+  "02_Narrow": {
+    "triangles": [
+      14888,
+      6812,
+      1512
+    ],
+    "parts": 197,
+    "boxes": 621,
+    "walkSamples": 180
+  },
+  "03_Mirage": {
+    "triangles": [
+      13872,
+      6204,
+      1464
+    ],
+    "parts": 182,
+    "boxes": 601,
+    "walkSamples": 155
+  },
+  "04_Ember": {
+    "triangles": [
+      3692,
+      1688,
+      440
+    ],
+    "parts": 47,
+    "boxes": 146,
+    "walkSamples": 87
+  },
+  "05_Court": {
+    "triangles": [
+      26200,
+      12592,
+      2760
+    ],
+    "parts": 363,
+    "boxes": 1099,
+    "walkSamples": 242
+  },
+  "06_Loop": {
+    "triangles": [
+      5768,
+      3368,
+      552
+    ],
+    "parts": 61,
+    "boxes": 172,
+    "walkSamples": 89
+  },
+  "07_Orchard": {
+    "triangles": [
+      8052,
+      4824,
+      792
+    ],
+    "parts": 91,
+    "boxes": 236,
+    "walkSamples": 91
+  },
+  "08_Oven": {
+    "triangles": [
+      12844,
+      7636,
+      1032
+    ],
+    "parts": 125,
+    "boxes": 332,
+    "walkSamples": 118
+  },
+  "09_Drift": {
+    "triangles": [
+      8880,
+      4380,
+      744
+    ],
+    "parts": 89,
+    "boxes": 260,
+    "walkSamples": 118
+  },
+  "10_Arc": {
+    "triangles": [
+      23676,
+      12456,
+      2856
+    ],
+    "parts": 366,
+    "boxes": 891,
+    "walkSamples": 196
+  },
+  "11_Keel": {
+    "triangles": [
+      35792,
+      17840,
+      4008
+    ],
+    "parts": 530,
+    "boxes": 1535,
+    "walkSamples": 320
+  },
+  "12_Aster": {
+    "triangles": [
+      133308,
+      71112,
+      15284
+    ],
+    "parts": 2001,
+    "boxes": 5671,
+    "walkSamples": 848
+  },
+  "13_Aurum": {
+    "triangles": [
+      14628,
+      7704,
+      1464
+    ],
+    "parts": 187,
+    "boxes": 567,
+    "walkSamples": 161
+  },
+  "14_Still": {
+    "triangles": [
+      49544,
+      23384,
+      4968
+    ],
+    "parts": 660,
+    "boxes": 2111,
+    "walkSamples": 366
+  },
+  "15_Ramp": {
+    "triangles": [
+      22532,
+      3620,
+      2016
+    ],
+    "parts": 191,
+    "boxes": 1479,
+    "walkSamples": 211
+  },
+  "16_Harbor": {
+    "triangles": [
+      16024,
+      9316,
+      1464
+    ],
+    "parts": 187,
+    "boxes": 555,
+    "walkSamples": 155
+  },
+  "17_Linden": {
+    "triangles": [
+      43168,
+      23356,
+      4536
+    ],
+    "parts": 591,
+    "boxes": 1659,
+    "walkSamples": 287
+  },
+  "18_Engine": {
+    "triangles": [
+      9296,
+      5132,
+      1140
+    ],
+    "parts": 105,
+    "boxes": 300,
+    "walkSamples": 126
+  },
+  "19_Kiln": {
+    "triangles": [
+      10360,
+      5332,
+      1504
+    ],
+    "parts": 116,
+    "boxes": 308,
+    "walkSamples": 126
+  },
+  "20_Freight": {
+    "triangles": [
+      7904,
+      4256,
+      876
+    ],
+    "parts": 71,
+    "boxes": 292,
+    "walkSamples": 99
+  }
+}
