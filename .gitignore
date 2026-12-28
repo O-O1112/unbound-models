@@ -1,0 +1,14 @@
+# Large zip bundles are hosted in GitHub Releases (v1.0.0)
+*.zip
+
+# Blender backups & Python cache
+*.blend1
+*.blend2
+__pycache__/
+*.py[cod]
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
