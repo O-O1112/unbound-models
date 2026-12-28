@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Unbound 第五批｜自然環境模型庫（36 款）</title>
+<style>
+  :root {
+    --bg: #141816;
+    --panel: #1d2420;
+    --card: #232b26;
+    --line: #334038;
+    --text: #e8ede9;
+    --muted: #9aa89e;
+    --accent: #77a86c;
+    --accent-soft: #2e402c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    padding: 28px 32px 20px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+  }
+  h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: .02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px;
+  }
+  .stat {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px 14px; min-width: 128px;
+  }
+  .stat b { display: block; font-size: 18px; color: var(--accent); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    padding: 16px 32px; background: var(--panel); border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 10;
+  }
+  button, input {
+    background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 8px; padding: 7px 12px; font-size: 13px;
+  }
+  button { cursor: pointer; }
+  button.active { background: var(--accent-soft); border-color: var(--accent); color: #d8efd2; }
+  input { min-width: 200px; outline: none; }
+  .spacer { flex: 1; }
+  main {
+    padding: 24px 32px 48px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .card img {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #262e29;
+  }
+  .body { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .title { font-size: 16px; font-weight: 600; }
+  .badge {
+    font-size: 11px; color: #cde2c8; background: var(--accent-soft);
+    border: 1px solid #415c3c; padding: 2px 8px; border-radius: 99px;
+  }
+  .meta { font-size: 12px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .links a {
+    font-size: 11px; color: var(--text); text-decoration: none;
+    background: #1a211d; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .empty { padding: 48px; text-align: center; color: var(--muted); grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Project Unbound 第五批｜自然環境模型庫</h1>
+  <p class="sub">離線可瀏覽圖庫 · 含 6 大生態區 36 款原創 3D 模型（Blender 5.2 Cycles AgX 渲染、三級 LOD、碰撞盒與內嵌法線貼圖）</p>
+  <div class="stats">
+    <div class="stat"><b>36</b><span>模型總數</span></div>
+    <div class="stat"><b>107,732</b><span>LOD0 總三角面</span></div>
+    <div class="stat"><b>24,218</b><span>LOD1 總三角面</span></div>
+    <div class="stat"><b>8,299</b><span>LOD2 總三角面 (-92.3%)</span></div>
+    <div class="stat"><b>74</b><span>獨立分件節點</span></div>
+    <div class="stat"><b>45</b><span>簡化碰撞盒</span></div>
+  </div>
+</header>
+<div class="controls">
+  <button class="cat active" data-cat="all">全部 (36)</button>
+  <button class="cat" data-cat="森林喬木">森林喬木</button><button class="cat" data-cat="城市植栽">城市植栽</button><button class="cat" data-cat="海岸濕地">海岸濕地</button><button class="cat" data-cat="草原地被">草原地被</button><button class="cat" data-cat="山區岩石">山區岩石</button><button class="cat" data-cat="倒木細節">倒木細節</button>
+  <span class="spacer"></span>
+  <input id="search" type="search" placeholder="搜尋名稱或編號...">
+  <button id="modeDay" class="active">日景</button>
+  <button id="modeNight">夜景</button>
+</div>
+<main id="grid"></main>
+<script>
+const ITEMS = [{"id": "01_Oak", "name": "橡樹", "category": "森林喬木", "tris": [12492, 2918, 604], "parts": ["Canopy", "Trunk"], "bounds": [9.417, 8.05, 7.621], "boxes": 2}, {"id": "02_OakYoung", "name": "幼齡橡樹", "category": "森林喬木", "tris": [6372, 1540, 348], "parts": ["Canopy", "Trunk"], "bounds": [3.308, 3.062, 3.087], "boxes": 2}, {"id": "03_Pine", "name": "針葉松樹", "category": "森林喬木", "tris": [25428, 2334, 864], "parts": ["Needles", "Trunk"], "bounds": [6.461, 6.025, 11.063], "boxes": 2}, {"id": "04_Birch", "name": "白樺樹", "category": "森林喬木", "tris": [4104, 952, 216], "parts": ["Canopy", "Trunk"], "bounds": [5.168, 3.39, 9.004], "boxes": 2}, {"id": "05_Maple", "name": "秋季楓樹", "category": "森林喬木", "tris": [6500, 1478, 716], "parts": ["Canopy", "Trunk"], "bounds": [7.778, 6.797, 6.985], "boxes": 2}, {"id": "06_DeadTree", "name": "枯木", "category": "森林喬木", "tris": [380, 172, 96], "parts": ["Branches", "Trunk"], "bounds": [3.861, 3.397, 5.749], "boxes": 1}, {"id": "07_StreetTree", "name": "行道樹", "category": "城市植栽", "tris": [2412, 680, 272], "parts": ["Canopy", "Grate", "Trunk"], "bounds": [3.799, 3.844, 5.3], "boxes": 3}, {"id": "08_Sakura", "name": "櫻花樹", "category": "城市植栽", "tris": [9072, 2130, 582], "parts": ["Blossoms", "Trunk"], "bounds": [6.902, 6.492, 5.955], "boxes": 2}, {"id": "09_PlanterTree", "name": "花槽小樹", "category": "城市植栽", "tris": [1340, 332, 176], "parts": ["Canopy", "Planter", "Trunk"], "bounds": [1.609, 1.63, 3.002], "boxes": 2}, {"id": "10_Hedge", "name": "修剪綠籬", "category": "城市植栽", "tris": [2180, 498, 246], "parts": ["Base", "Foliage"], "bounds": [2.804, 1.059, 1.288], "boxes": 1}, {"id": "11_Bush", "name": "灌木叢", "category": "城市植栽", "tris": [1748, 428, 182], "parts": ["Foliage", "Stems"], "bounds": [1.891, 1.882, 1.288], "boxes": 1}, {"id": "12_FlowerBed", "name": "花圃草花", "category": "城市植栽", "tris": [2010, 720, 300], "parts": ["Border", "Plants"], "bounds": [2.5, 1.36, 0.716], "boxes": 1}, {"id": "13_Palm", "name": "椰子棕櫚樹", "category": "海岸濕地", "tris": [4296, 1300, 466], "parts": ["Fronds", "Trunk"], "bounds": [6.69, 6.046, 9.369], "boxes": 1}, {"id": "14_Driftwood", "name": "海灘漂流木", "category": "海岸濕地", "tris": [150, 90, 68], "parts": ["Branches", "Log"], "bounds": [3.814, 1.242, 0.671], "boxes": 1}, {"id": "15_Reed", "name": "蘆葦叢", "category": "海岸濕地", "tris": [1008, 420, 220], "parts": ["Plumes", "Stalks"], "bounds": [1.294, 1.417, 2.266], "boxes": 1}, {"id": "16_Seagrass", "name": "海草叢", "category": "海岸濕地", "tris": [432, 95, 41], "parts": ["Bed", "Blades"], "bounds": [1.162, 1.17, 0.985], "boxes": 1}, {"id": "17_CoralRock", "name": "潮間帶礁岩", "category": "海岸濕地", "tris": [500, 140, 80], "parts": ["Algae", "Rock"], "bounds": [2.696, 2.077, 1.16], "boxes": 1}, {"id": "18_SandMound", "name": "沙丘沙堆", "category": "海岸濕地", "tris": [528, 240, 69], "parts": ["Details", "Sand"], "bounds": [4.516, 3.547, 1.022], "boxes": 1}, {"id": "19_TallGrass", "name": "高草叢", "category": "草原地被", "tris": [960, 195, 65], "parts": ["BaseGrass", "DryTips"], "bounds": [1.323, 1.341, 1.095], "boxes": 1}, {"id": "20_WildGrass", "name": "野草團", "category": "草原地被", "tris": [638, 135, 36], "parts": ["Core", "Outer"], "bounds": [0.874, 1.226, 0.376], "boxes": 1}, {"id": "21_Fern", "name": "蕨類植物", "category": "草原地被", "tris": [202, 83, 35], "parts": ["Crown", "Fronds"], "bounds": [1.293, 1.3, 0.533], "boxes": 1}, {"id": "22_Clover", "name": "三葉草地被", "category": "草原地被", "tris": [2000, 920, 440], "parts": ["Leaves", "Patch"], "bounds": [1.036, 1.002, 0.17], "boxes": 1}, {"id": "23_Wildflower", "name": "野花叢", "category": "草原地被", "tris": [1204, 410, 162], "parts": ["Blossoms", "Grass"], "bounds": [1.045, 0.901, 0.63], "boxes": 1}, {"id": "24_FallenLeaves", "name": "落葉堆", "category": "草原地被", "tris": [1200, 540, 260], "parts": ["Leaves", "Mound"], "bounds": [1.891, 1.461, 0.207], "boxes": 1}, {"id": "25_BoulderLarge", "name": "花崗岩巨石", "category": "山區岩石", "tris": [1920, 120, 60], "parts": ["BaseRocks", "MainRock"], "bounds": [3.268, 2.713, 1.92], "boxes": 1}, {"id": "26_BoulderFlat", "name": "扁平岩板", "category": "山區岩石", "tris": [400, 100, 40], "parts": ["SlabMain", "SlabStep"], "bounds": [3.614, 2.988, 0.463], "boxes": 1}, {"id": "27_CliffChunk", "name": "峭壁岩塊", "category": "山區岩石", "tris": [1680, 120, 60], "parts": ["LowerCliff", "UpperLedge"], "bounds": [4.648, 3.314, 3.827], "boxes": 1}, {"id": "28_ScreePile", "name": "碎石堆", "category": "山區岩石", "tris": [2320, 300, 160], "parts": ["Core", "Stones"], "bounds": [2.687, 2.277, 0.733], "boxes": 1}, {"id": "29_MossyRock", "name": "青苔岩石", "category": "山區岩石", "tris": [420, 120, 60], "parts": ["Moss", "Rock"], "bounds": [2.376, 1.914, 1.097], "boxes": 1}, {"id": "30_AlpineShrub", "name": "高山矮松", "category": "山區岩石", "tris": [2072, 506, 214], "parts": ["Branches", "Needles"], "bounds": [2.581, 2.388, 0.996], "boxes": 1}, {"id": "31_Stump", "name": "年輪樹樁", "category": "倒木細節", "tris": [260, 100, 52], "parts": ["Bark", "CutFace"], "bounds": [1.39, 1.457, 0.691], "boxes": 1}, {"id": "32_FallenLog", "name": "倒地原木", "category": "倒木細節", "tris": [328, 148, 108], "parts": ["EndsAndMoss", "Log"], "bounds": [3.94, 0.672, 0.643], "boxes": 1}, {"id": "33_BranchPile", "name": "枯枝堆", "category": "倒木細節", "tris": [352, 236, 96], "parts": ["LowerBranches", "UpperTwigs"], "bounds": [1.181, 1.236, 0.437], "boxes": 1}, {"id": "34_MushroomCluster", "name": "野生菇群", "category": "倒木細節", "tris": [2410, 1160, 290], "parts": ["MossBase", "Mushrooms"], "bounds": [0.984, 0.804, 0.505], "boxes": 1}, {"id": "35_Cattail", "name": "香蒲水燭", "category": "倒木細節", "tris": [634, 178, 99], "parts": ["Heads", "Leaves"], "bounds": [0.838, 1.002, 1.756], "boxes": 1}, {"id": "36_VineCluster", "name": "藤蔓叢", "category": "倒木細節", "tris": [7780, 2380, 516], "parts": ["Leaves", "Stems"], "bounds": [2.385, 0.485, 2.553], "boxes": 1}];
+let curCat = 'all';
+let curMode = 'Day';
+let query = '';
+const grid = document.getElementById('grid');
+function render() {
+  const list = ITEMS.filter(x =>
+    (curCat === 'all' || x.category === curCat) &&
+    (!query || x.name.includes(query) || x.id.toLowerCase().includes(query))
+  );
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">找不到符合條件的模型。</div>';
+    return;
+  }
+  grid.innerHTML = list.map(x => (
+    '<article class="card">' +
+    '<img src="' + x.id + '/' + curMode + '.png" alt="' + x.name + '" loading="lazy">' +
+    '<div class="body">' +
+    '<div class="row">' +
+    '<div class="title">' + x.id.slice(0,2) + '｜' + x.name + '</div>' +
+    '<span class="badge">' + x.category + '</span>' +
+    '</div>' +
+    '<div class="meta">' + x.id + ' · 尺寸 ' + x.bounds[0] + ' × ' + x.bounds[1] + ' × ' + x.bounds[2] + ' m</div>' +
+    '<div class="meta">三角面：' + x.tris[0].toLocaleString() + ' / ' + x.tris[1].toLocaleString() + ' / ' + x.tris[2].toLocaleString() + '</div>' +
+    '<div class="meta">分件：' + x.parts.join(', ') + ' · 碰撞盒：' + x.boxes + '</div>' +
+    '<div class="links">' +
+    '<a href="' + x.id + '/' + x.id + '.blend">.blend</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD0.glb">LOD0</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD1.glb">LOD1</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD2.glb">LOD2</a>' +
+    '<a href="' + x.id + '/' + x.id + '_Collision.glb">COL</a>' +
+    '</div></div></article>'
+  )).join('');
+}
+document.querySelectorAll('.cat').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.cat').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  curCat = btn.dataset.cat;
+  render();
+});
+document.getElementById('search').oninput = e => { query = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('modeDay').onclick = () => {
+  curMode = 'Day';
+  document.getElementById('modeDay').classList.add('active');
+  document.getElementById('modeNight').classList.remove('active');
+  render();
+};
+document.getElementById('modeNight').onclick = () => {
+  curMode = 'Night';
+  document.getElementById('modeNight').classList.add('active');
+  document.getElementById('modeDay').classList.remove('active');
+  render();
+};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,688 @@
+{
+  "01_Oak": {
+    "name": "橡樹",
+    "category": "森林喬木",
+    "triangles": [
+      12492,
+      2918,
+      604
+    ],
+    "parts": [
+      "Canopy",
+      "Trunk"
+    ],
+    "bounds": [
+      9.417,
+      8.05,
+      7.621
+    ],
+    "boxes": 2
+  },
+  "02_OakYoung": {
+    "name": "幼齡橡樹",
+    "category": "森林喬木",
+    "triangles": [
+      6372,
+      1540,
+      348
+    ],
+    "parts": [
+      "Canopy",
+      "Trunk"
+    ],
+    "bounds": [
+      3.308,
+      3.062,
+      3.087
+    ],
+    "boxes": 2
+  },
+  "03_Pine": {
+    "name": "針葉松樹",
+    "category": "森林喬木",
+    "triangles": [
+      25428,
+      2334,
+      864
+    ],
+    "parts": [
+      "Needles",
+      "Trunk"
+    ],
+    "bounds": [
+      6.461,
+      6.025,
+      11.063
+    ],
+    "boxes": 2
+  },
+  "04_Birch": {
+    "name": "白樺樹",
+    "category": "森林喬木",
+    "triangles": [
+      4104,
+      952,
+      216
+    ],
+    "parts": [
+      "Canopy",
+      "Trunk"
+    ],
+    "bounds": [
+      5.168,
+      3.39,
+      9.004
+    ],
+    "boxes": 2
+  },
+  "05_Maple": {
+    "name": "秋季楓樹",
+    "category": "森林喬木",
+    "triangles": [
+      6500,
+      1478,
+      716
+    ],
+    "parts": [
+      "Canopy",
+      "Trunk"
+    ],
+    "bounds": [
+      7.778,
+      6.797,
+      6.985
+    ],
+    "boxes": 2
+  },
+  "06_DeadTree": {
+    "name": "枯木",
+    "category": "森林喬木",
+    "triangles": [
+      380,
+      172,
+      96
+    ],
+    "parts": [
+      "Branches",
+      "Trunk"
+    ],
+    "bounds": [
+      3.861,
+      3.397,
+      5.749
+    ],
+    "boxes": 1
+  },
+  "07_StreetTree": {
+    "name": "行道樹",
+    "category": "城市植栽",
+    "triangles": [
+      2412,
+      680,
+      272
+    ],
+    "parts": [
+      "Canopy",
+      "Grate",
+      "Trunk"
+    ],
+    "bounds": [
+      3.799,
+      3.844,
+      5.3
+    ],
+    "boxes": 3
+  },
+  "08_Sakura": {
+    "name": "櫻花樹",
+    "category": "城市植栽",
+    "triangles": [
+      9072,
+      2130,
+      582
+    ],
+    "parts": [
+      "Blossoms",
+      "Trunk"
+    ],
+    "bounds": [
+      6.902,
+      6.492,
+      5.955
+    ],
+    "boxes": 2
+  },
+  "09_PlanterTree": {
+    "name": "花槽小樹",
+    "category": "城市植栽",
+    "triangles": [
+      1340,
+      332,
+      176
+    ],
+    "parts": [
+      "Canopy",
+      "Planter",
+      "Trunk"
+    ],
+    "bounds": [
+      1.609,
+      1.63,
+      3.002
+    ],
+    "boxes": 2
+  },
+  "10_Hedge": {
+    "name": "修剪綠籬",
+    "category": "城市植栽",
+    "triangles": [
+      2180,
+      498,
+      246
+    ],
+    "parts": [
+      "Base",
+      "Foliage"
+    ],
+    "bounds": [
+      2.804,
+      1.059,
+      1.288
+    ],
+    "boxes": 1
+  },
+  "11_Bush": {
+    "name": "灌木叢",
+    "category": "城市植栽",
+    "triangles": [
+      1748,
+      428,
+      182
+    ],
+    "parts": [
+      "Foliage",
+      "Stems"
+    ],
+    "bounds": [
+      1.891,
+      1.882,
+      1.288
+    ],
+    "boxes": 1
+  },
+  "12_FlowerBed": {
+    "name": "花圃草花",
+    "category": "城市植栽",
+    "triangles": [
+      2010,
+      720,
+      300
+    ],
+    "parts": [
+      "Border",
+      "Plants"
+    ],
+    "bounds": [
+      2.5,
+      1.36,
+      0.716
+    ],
+    "boxes": 1
+  },
+  "13_Palm": {
+    "name": "椰子棕櫚樹",
+    "category": "海岸濕地",
+    "triangles": [
+      4296,
+      1300,
+      466
+    ],
+    "parts": [
+      "Fronds",
+      "Trunk"
+    ],
+    "bounds": [
+      6.69,
+      6.046,
+      9.369
+    ],
+    "boxes": 1
+  },
+  "14_Driftwood": {
+    "name": "海灘漂流木",
+    "category": "海岸濕地",
+    "triangles": [
+      150,
+      90,
+      68
+    ],
+    "parts": [
+      "Branches",
+      "Log"
+    ],
+    "bounds": [
+      3.814,
+      1.242,
+      0.671
+    ],
+    "boxes": 1
+  },
+  "15_Reed": {
+    "name": "蘆葦叢",
+    "category": "海岸濕地",
+    "triangles": [
+      1008,
+      420,
+      220
+    ],
+    "parts": [
+      "Plumes",
+      "Stalks"
+    ],
+    "bounds": [
+      1.294,
+      1.417,
+      2.266
+    ],
+    "boxes": 1
+  },
+  "16_Seagrass": {
+    "name": "海草叢",
+    "category": "海岸濕地",
+    "triangles": [
+      432,
+      95,
+      41
+    ],
+    "parts": [
+      "Bed",
+      "Blades"
+    ],
+    "bounds": [
+      1.162,
+      1.17,
+      0.985
+    ],
+    "boxes": 1
+  },
+  "17_CoralRock": {
+    "name": "潮間帶礁岩",
+    "category": "海岸濕地",
+    "triangles": [
+      500,
+      140,
+      80
+    ],
+    "parts": [
+      "Algae",
+      "Rock"
+    ],
+    "bounds": [
+      2.696,
+      2.077,
+      1.16
+    ],
+    "boxes": 1
+  },
+  "18_SandMound": {
+    "name": "沙丘沙堆",
+    "category": "海岸濕地",
+    "triangles": [
+      528,
+      240,
+      69
+    ],
+    "parts": [
+      "Details",
+      "Sand"
+    ],
+    "bounds": [
+      4.516,
+      3.547,
+      1.022
+    ],
+    "boxes": 1
+  },
+  "19_TallGrass": {
+    "name": "高草叢",
+    "category": "草原地被",
+    "triangles": [
+      960,
+      195,
+      65
+    ],
+    "parts": [
+      "BaseGrass",
+      "DryTips"
+    ],
+    "bounds": [
+      1.323,
+      1.341,
+      1.095
+    ],
+    "boxes": 1
+  },
+  "20_WildGrass": {
+    "name": "野草團",
+    "category": "草原地被",
+    "triangles": [
+      638,
+      135,
+      36
+    ],
+    "parts": [
+      "Core",
+      "Outer"
+    ],
+    "bounds": [
+      0.874,
+      1.226,
+      0.376
+    ],
+    "boxes": 1
+  },
+  "21_Fern": {
+    "name": "蕨類植物",
+    "category": "草原地被",
+    "triangles": [
+      202,
+      83,
+      35
+    ],
+    "parts": [
+      "Crown",
+      "Fronds"
+    ],
+    "bounds": [
+      1.293,
+      1.3,
+      0.533
+    ],
+    "boxes": 1
+  },
+  "22_Clover": {
+    "name": "三葉草地被",
+    "category": "草原地被",
+    "triangles": [
+      2000,
+      920,
+      440
+    ],
+    "parts": [
+      "Leaves",
+      "Patch"
+    ],
+    "bounds": [
+      1.036,
+      1.002,
+      0.17
+    ],
+    "boxes": 1
+  },
+  "23_Wildflower": {
+    "name": "野花叢",
+    "category": "草原地被",
+    "triangles": [
+      1204,
+      410,
+      162
+    ],
+    "parts": [
+      "Blossoms",
+      "Grass"
+    ],
+    "bounds": [
+      1.045,
+      0.901,
+      0.63
+    ],
+    "boxes": 1
+  },
+  "24_FallenLeaves": {
+    "name": "落葉堆",
+    "category": "草原地被",
+    "triangles": [
+      1200,
+      540,
+      260
+    ],
+    "parts": [
+      "Leaves",
+      "Mound"
+    ],
+    "bounds": [
+      1.891,
+      1.461,
+      0.207
+    ],
+    "boxes": 1
+  },
+  "25_BoulderLarge": {
+    "name": "花崗岩巨石",
+    "category": "山區岩石",
+    "triangles": [
+      1920,
+      120,
+      60
+    ],
+    "parts": [
+      "BaseRocks",
+      "MainRock"
+    ],
+    "bounds": [
+      3.268,
+      2.713,
+      1.92
+    ],
+    "boxes": 1
+  },
+  "26_BoulderFlat": {
+    "name": "扁平岩板",
+    "category": "山區岩石",
+    "triangles": [
+      400,
+      100,
+      40
+    ],
+    "parts": [
+      "SlabMain",
+      "SlabStep"
+    ],
+    "bounds": [
+      3.614,
+      2.988,
+      0.463
+    ],
+    "boxes": 1
+  },
+  "27_CliffChunk": {
+    "name": "峭壁岩塊",
+    "category": "山區岩石",
+    "triangles": [
+      1680,
+      120,
+      60
+    ],
+    "parts": [
+      "LowerCliff",
+      "UpperLedge"
+    ],
+    "bounds": [
+      4.648,
+      3.314,
+      3.827
+    ],
+    "boxes": 1
+  },
+  "28_ScreePile": {
+    "name": "碎石堆",
+    "category": "山區岩石",
+    "triangles": [
+      2320,
+      300,
+      160
+    ],
+    "parts": [
+      "Core",
+      "Stones"
+    ],
+    "bounds": [
+      2.687,
+      2.277,
+      0.733
+    ],
+    "boxes": 1
+  },
+  "29_MossyRock": {
+    "name": "青苔岩石",
+    "category": "山區岩石",
+    "triangles": [
+      420,
+      120,
+      60
+    ],
+    "parts": [
+      "Moss",
+      "Rock"
+    ],
+    "bounds": [
+      2.376,
+      1.914,
+      1.097
+    ],
+    "boxes": 1
+  },
+  "30_AlpineShrub": {
+    "name": "高山矮松",
+    "category": "山區岩石",
+    "triangles": [
+      2072,
+      506,
+      214
+    ],
+    "parts": [
+      "Branches",
+      "Needles"
+    ],
+    "bounds": [
+      2.581,
+      2.388,
+      0.996
+    ],
+    "boxes": 1
+  },
+  "31_Stump": {
+    "name": "年輪樹樁",
+    "category": "倒木細節",
+    "triangles": [
+      260,
+      100,
+      52
+    ],
+    "parts": [
+      "Bark",
+      "CutFace"
+    ],
+    "bounds": [
+      1.39,
+      1.457,
+      0.691
+    ],
+    "boxes": 1
+  },
+  "32_FallenLog": {
+    "name": "倒地原木",
+    "category": "倒木細節",
+    "triangles": [
+      328,
+      148,
+      108
+    ],
+    "parts": [
+      "EndsAndMoss",
+      "Log"
+    ],
+    "bounds": [
+      3.94,
+      0.672,
+      0.643
+    ],
+    "boxes": 1
+  },
+  "33_BranchPile": {
+    "name": "枯枝堆",
+    "category": "倒木細節",
+    "triangles": [
+      352,
+      236,
+      96
+    ],
+    "parts": [
+      "LowerBranches",
+      "UpperTwigs"
+    ],
+    "bounds": [
+      1.181,
+      1.236,
+      0.437
+    ],
+    "boxes": 1
+  },
+  "34_MushroomCluster": {
+    "name": "野生菇群",
+    "category": "倒木細節",
+    "triangles": [
+      2410,
+      1160,
+      290
+    ],
+    "parts": [
+      "MossBase",
+      "Mushrooms"
+    ],
+    "bounds": [
+      0.984,
+      0.804,
+      0.505
+    ],
+    "boxes": 1
+  },
+  "35_Cattail": {
+    "name": "香蒲水燭",
+    "category": "倒木細節",
+    "triangles": [
+      634,
+      178,
+      99
+    ],
+    "parts": [
+      "Heads",
+      "Leaves"
+    ],
+    "bounds": [
+      0.838,
+      1.002,
+      1.756
+    ],
+    "boxes": 1
+  },
+  "36_VineCluster": {
+    "name": "藤蔓叢",
+    "category": "倒木細節",
+    "triangles": [
+      7780,
+      2380,
+      516
+    ],
+    "parts": [
+      "Leaves",
+      "Stems"
+    ],
+    "bounds": [
+      2.385,
+      0.485,
+      2.553
+    ],
+    "boxes": 1
+  }
+}
