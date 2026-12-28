@@ -1,0 +1,377 @@
+{
+  "VX-9": {
+    "LOD0": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 23656,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 5016,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 544,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Sentinel45": {
+    "LOD0": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 25812,
+      "images": 10
+    },
+    "LOD1": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 5124,
+      "images": 10
+    },
+    "LOD2": {
+      "parts": [
+        "Chassis",
+        "Heel",
+        "Slide",
+        "Style"
+      ],
+      "triangles": 788,
+      "images": 10
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Kestrel7": {
+    "LOD0": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 33616,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 7288,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 1088,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "ARX-56": {
+    "LOD0": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 45176,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 9344,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 1428,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Vanguard12": {
+    "LOD0": {
+      "parts": [
+        "Body",
+        "Forepiece",
+        "Style"
+      ],
+      "triangles": 24908,
+      "images": 8
+    },
+    "LOD1": {
+      "parts": [
+        "Body",
+        "Forepiece",
+        "Style"
+      ],
+      "triangles": 4760,
+      "images": 8
+    },
+    "LOD2": {
+      "parts": [
+        "Body",
+        "Forepiece",
+        "Style"
+      ],
+      "triangles": 592,
+      "images": 8
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Spectre80": {
+    "LOD0": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 90708,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 14808,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Body",
+        "Magazine",
+        "Optic",
+        "Style"
+      ],
+      "triangles": 2572,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Talon": {
+    "LOD0": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 15224,
+      "images": 8
+    },
+    "LOD1": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 3076,
+      "images": 8
+    },
+    "LOD2": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 664,
+      "images": 8
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Ranger": {
+    "LOD0": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 10308,
+      "images": 10
+    },
+    "LOD1": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 1636,
+      "images": 10
+    },
+    "LOD2": {
+      "parts": [
+        "Blade",
+        "Handle",
+        "Style"
+      ],
+      "triangles": 304,
+      "images": 10
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 1716,
+      "images": 0
+    }
+  },
+  "Ironwood": {
+    "LOD0": {
+      "parts": [
+        "Style",
+        "Timber",
+        "Wrap"
+      ],
+      "triangles": 21076,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Style",
+        "Timber",
+        "Wrap"
+      ],
+      "triangles": 4358,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Style",
+        "Timber",
+        "Wrap"
+      ],
+      "triangles": 736,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 2292,
+      "images": 0
+    }
+  },
+  "Breaker": {
+    "LOD0": {
+      "parts": [
+        "Hook",
+        "Style",
+        "Wrap"
+      ],
+      "triangles": 28904,
+      "images": 6
+    },
+    "LOD1": {
+      "parts": [
+        "Hook",
+        "Style",
+        "Wrap"
+      ],
+      "triangles": 6200,
+      "images": 6
+    },
+    "LOD2": {
+      "parts": [
+        "Hook",
+        "Style",
+        "Wrap"
+      ],
+      "triangles": 532,
+      "images": 6
+    },
+    "Arctic": {
+      "parts": [
+        "Arctic"
+      ],
+      "triangles": 2292,
+      "images": 0
+    }
+  }
+}
