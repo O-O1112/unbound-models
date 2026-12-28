@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Unbound 車庫</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101517;color:#f3f1ea;font-family:Arial,"Microsoft JhengHei",sans-serif}main{width:min(1150px,94%);margin:3vh auto}header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}header{padding:15px 0;border-bottom:1px solid #435056;font-size:13px;letter-spacing:.14em}b{color:#ff955e}h1{font-size:clamp(30px,4vw,59px);margin:16px 0;letter-spacing:-.04em}small{color:#afbbbe;font-size:15px;letter-spacing:.05em}img{display:block;width:100%;height:min(57vh,62vw);object-fit:contain;background:#1a2227}button,a{font:inherit;font-size:14px;color:#bac6cc;border:1px solid #405055;background:transparent;padding:9px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover{color:white;border-color:white}[aria-pressed=true]{border-color:#ff955e;color:#ff955e}nav{margin:15px 0;justify-content:flex-start}footer{border-top:1px solid #405055;padding:14px 0}a{display:inline-block;margin:3px}p{color:#a5b5bb;font-size:13px}
+</style><main><header><strong>UNBOUND &nbsp; / &nbsp; 車庫</strong><b>VEHICLES &nbsp; 01–05</b></header>
+<nav id="models"></nav><h1 id="title"></h1><img id="photo" alt="模型預覽"><nav id="views"></nav><footer><small>開啟模型檔案</small><div id="files"></div></footer><p>Blender Cycles 渲染預覽　／　碰撞模型僅供物理運算使用</p></main>
+<script>
+const cars=[['Vesper 48','四門房車','../vesper_48','Vesper48'],['Apex R','雙門跑車','ApexR'],['Terra X','休旅車','TerraX'],['Atlas D','商用貨車','AtlasD'],['Raven 900','重型機車','Raven900']];
+const views={Front:'車頭',Rear:'車尾',Profile:'側面',Open:'開門',Engine:'引擎',Cabin:'內裝'};
+const el=id=>document.getElementById(id);
+function tabs(id,items,active,select){el(id).replaceChildren(...items.map(([key,label])=>{const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',active===key);b.onclick=()=>select(key);return b}))}
+function show(i,v){
+ const [name,kind,path,file=path]=cars[i];
+ const choices=['Front','Rear','Profile',i===4?'Engine':'Open'];if(!i)choices.push('Cabin');
+ if(!choices.includes(v))v='Front';
+ tabs('models',cars.map((c,j)=>[j,c[0]]),i,j=>show(j,v));
+ tabs('views',choices.map(k=>[k,views[k]]),v,k=>show(i,k));
+ el('title').textContent=name+'　'+kind;el('photo').src=path+'/'+v+'.png';el('photo').alt=name+' '+views[v];
+ el('files').replaceChildren(...['Blender','LOD0','LOD1','LOD2','Collision'].map(k=>{const a=document.createElement('a');a.textContent=k;a.href=path+'/'+file+(k==='Blender'?'.blend':'_'+k+'.glb');a.download='';return a}));
+}
+show(1,'Front')
+</script></html>

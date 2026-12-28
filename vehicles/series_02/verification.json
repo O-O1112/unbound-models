@@ -1,0 +1,170 @@
+{
+  "ApexR": {
+    "LOD0": {
+      "meshes": 9,
+      "xyz": [
+        2.365,
+        4.629,
+        1.268
+      ],
+      "triangles": 144436,
+      "axes": 8
+    },
+    "LOD1": {
+      "meshes": 9,
+      "xyz": [
+        2.365,
+        4.629,
+        1.268
+      ],
+      "triangles": 23512,
+      "axes": 8
+    },
+    "LOD2": {
+      "meshes": 9,
+      "xyz": [
+        2.365,
+        4.629,
+        1.268
+      ],
+      "triangles": 7568,
+      "axes": 8
+    },
+    "Collision": {
+      "meshes": 6,
+      "xyz": [
+        1.939,
+        4.41,
+        1.179
+      ],
+      "triangles": 264,
+      "axes": 0
+    }
+  },
+  "TerraX": {
+    "LOD0": {
+      "meshes": 10,
+      "xyz": [
+        2.365,
+        5.112,
+        1.989
+      ],
+      "triangles": 137706,
+      "axes": 9
+    },
+    "LOD1": {
+      "meshes": 10,
+      "xyz": [
+        2.365,
+        5.112,
+        1.989
+      ],
+      "triangles": 22230,
+      "axes": 9
+    },
+    "LOD2": {
+      "meshes": 10,
+      "xyz": [
+        2.365,
+        5.112,
+        1.989
+      ],
+      "triangles": 7458,
+      "axes": 9
+    },
+    "Collision": {
+      "meshes": 6,
+      "xyz": [
+        1.974,
+        4.836,
+        1.741
+      ],
+      "triangles": 264,
+      "axes": 0
+    }
+  },
+  "AtlasD": {
+    "LOD0": {
+      "meshes": 11,
+      "xyz": [
+        2.849,
+        6.977,
+        3.326
+      ],
+      "triangles": 136424,
+      "axes": 8
+    },
+    "LOD1": {
+      "meshes": 11,
+      "xyz": [
+        2.849,
+        6.977,
+        3.326
+      ],
+      "triangles": 23304,
+      "axes": 8
+    },
+    "LOD2": {
+      "meshes": 11,
+      "xyz": [
+        2.849,
+        6.977,
+        3.326
+      ],
+      "triangles": 4928,
+      "axes": 8
+    },
+    "Collision": {
+      "meshes": 7,
+      "xyz": [
+        2.366,
+        6.615,
+        3.307
+      ],
+      "triangles": 276,
+      "axes": 0
+    }
+  },
+  "Raven900": {
+    "LOD0": {
+      "meshes": 6,
+      "xyz": [
+        0.942,
+        2.097,
+        1.267
+      ],
+      "triangles": 47732,
+      "axes": 3
+    },
+    "LOD1": {
+      "meshes": 6,
+      "xyz": [
+        0.942,
+        2.094,
+        1.266
+      ],
+      "triangles": 12440,
+      "axes": 3
+    },
+    "LOD2": {
+      "meshes": 6,
+      "xyz": [
+        0.95,
+        2.094,
+        1.27
+      ],
+      "triangles": 3812,
+      "axes": 3
+    },
+    "Collision": {
+      "meshes": 5,
+      "xyz": [
+        0.412,
+        2.094,
+        1.003
+      ],
+      "triangles": 156,
+      "axes": 0
+    }
+  }
+}
