@@ -1,0 +1,527 @@
+{
+  "01_DogShepherd": {
+    "name": "德國牧羊犬",
+    "category": "都市寵物",
+    "triangles": [
+      1352,
+      716,
+      464
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.284,
+      1.324,
+      0.875
+    ],
+    "boxes": 1
+  },
+  "02_DogGolden": {
+    "name": "黃金獵犬",
+    "category": "都市寵物",
+    "triangles": [
+      1272,
+      692,
+      472
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.3,
+      1.31,
+      0.797
+    ],
+    "boxes": 1
+  },
+  "03_DogShiba": {
+    "name": "柴犬",
+    "category": "都市寵物",
+    "triangles": [
+      1496,
+      772,
+      504
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.25,
+      0.817,
+      0.678
+    ],
+    "boxes": 1
+  },
+  "04_CatTabby": {
+    "name": "虎斑貓",
+    "category": "都市寵物",
+    "triangles": [
+      1464,
+      754,
+      494
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.176,
+      0.699,
+      0.562
+    ],
+    "boxes": 1
+  },
+  "05_CatBlack": {
+    "name": "黑貓",
+    "category": "都市寵物",
+    "triangles": [
+      1384,
+      734,
+      474
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.168,
+      0.706,
+      0.576
+    ],
+    "boxes": 1
+  },
+  "06_Pigeon": {
+    "name": "城市鴿子",
+    "category": "飛鳥禽類",
+    "triangles": [
+      400,
+      372,
+      296
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      0.227,
+      0.5,
+      0.364
+    ],
+    "boxes": 1
+  },
+  "07_Seagull": {
+    "name": "海岸海鷗",
+    "category": "飛鳥禽類",
+    "triangles": [
+      400,
+      372,
+      296
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      0.302,
+      0.666,
+      0.486
+    ],
+    "boxes": 1
+  },
+  "08_Crow": {
+    "name": "烏鴉",
+    "category": "飛鳥禽類",
+    "triangles": [
+      400,
+      372,
+      296
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      0.277,
+      0.611,
+      0.445
+    ],
+    "boxes": 1
+  },
+  "09_Eagle": {
+    "name": "白頭海鷹",
+    "category": "飛鳥禽類",
+    "triangles": [
+      440,
+      412,
+      336
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      2.071,
+      1.055,
+      0.537
+    ],
+    "boxes": 1
+  },
+  "10_Duck": {
+    "name": "綠頭鴨",
+    "category": "飛鳥禽類",
+    "triangles": [
+      400,
+      372,
+      296
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      0.302,
+      0.666,
+      0.486
+    ],
+    "boxes": 1
+  },
+  "11_Tuna": {
+    "name": "鮪魚",
+    "category": "海洋水域",
+    "triangles": [
+      700,
+      432,
+      356
+    ],
+    "parts": [
+      "Body",
+      "Fins",
+      "Tail"
+    ],
+    "bounds": [
+      0.454,
+      1.433,
+      0.42
+    ],
+    "boxes": 1
+  },
+  "12_Clownfish": {
+    "name": "小丑魚",
+    "category": "海洋水域",
+    "triangles": [
+      940,
+      672,
+      596
+    ],
+    "parts": [
+      "Body",
+      "Fins",
+      "Tail"
+    ],
+    "bounds": [
+      0.173,
+      0.419,
+      0.2
+    ],
+    "boxes": 1
+  },
+  "13_Shark": {
+    "name": "灰礁鯊",
+    "category": "海洋水域",
+    "triangles": [
+      700,
+      432,
+      356
+    ],
+    "parts": [
+      "Body",
+      "Fins",
+      "Tail"
+    ],
+    "bounds": [
+      0.874,
+      2.899,
+      0.808
+    ],
+    "boxes": 1
+  },
+  "14_SeaTurtle": {
+    "name": "海龜",
+    "category": "海洋水域",
+    "triangles": [
+      660,
+      392,
+      316
+    ],
+    "parts": [
+      "Flippers",
+      "Head",
+      "Shell"
+    ],
+    "bounds": [
+      1.411,
+      1.22,
+      0.35
+    ],
+    "boxes": 1
+  },
+  "15_Crab": {
+    "name": "沙灘螃蟹",
+    "category": "海洋水域",
+    "triangles": [
+      608,
+      496,
+      432
+    ],
+    "parts": [
+      "Body",
+      "Claws",
+      "Legs"
+    ],
+    "bounds": [
+      0.61,
+      0.405,
+      0.204
+    ],
+    "boxes": 1
+  },
+  "16_Deer": {
+    "name": "梅花公鹿",
+    "category": "森林野生",
+    "triangles": [
+      1488,
+      834,
+      606
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.612,
+      1.462,
+      1.86
+    ],
+    "boxes": 1
+  },
+  "17_Fox": {
+    "name": "赤狐",
+    "category": "森林野生",
+    "triangles": [
+      1432,
+      736,
+      484
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.21,
+      1.001,
+      0.658
+    ],
+    "boxes": 1
+  },
+  "18_Rabbit": {
+    "name": "野兔",
+    "category": "森林野生",
+    "triangles": [
+      1280,
+      682,
+      486
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.202,
+      0.492,
+      0.512
+    ],
+    "boxes": 1
+  },
+  "19_Boar": {
+    "name": "野豬",
+    "category": "森林野生",
+    "triangles": [
+      1392,
+      756,
+      504
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.5,
+      1.725,
+      0.962
+    ],
+    "boxes": 1
+  },
+  "20_Bear": {
+    "name": "棕熊",
+    "category": "森林野生",
+    "triangles": [
+      1200,
+      662,
+      466
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.68,
+      1.742,
+      1.253
+    ],
+    "boxes": 1
+  },
+  "21_Cow": {
+    "name": "乳牛",
+    "category": "牧場動物",
+    "triangles": [
+      1332,
+      752,
+      532
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.68,
+      2.196,
+      1.424
+    ],
+    "boxes": 1
+  },
+  "22_Pig": {
+    "name": "粉紅豬",
+    "category": "牧場動物",
+    "triangles": [
+      1272,
+      692,
+      472
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.5,
+      1.24,
+      0.791
+    ],
+    "boxes": 1
+  },
+  "23_Horse": {
+    "name": "駿馬",
+    "category": "牧場動物",
+    "triangles": [
+      1444,
+      766,
+      490
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.6,
+      2.409,
+      2.04
+    ],
+    "boxes": 1
+  },
+  "24_Chicken": {
+    "name": "公雞",
+    "category": "牧場動物",
+    "triangles": [
+      420,
+      392,
+      316
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail",
+      "Wings"
+    ],
+    "bounds": [
+      0.302,
+      0.646,
+      0.529
+    ],
+    "boxes": 1
+  },
+  "25_Squirrel": {
+    "name": "松鼠",
+    "category": "牧場動物",
+    "triangles": [
+      1528,
+      790,
+      514
+    ],
+    "parts": [
+      "Body",
+      "Head",
+      "Legs",
+      "Tail"
+    ],
+    "bounds": [
+      0.136,
+      0.451,
+      0.414
+    ],
+    "boxes": 1
+  }
+}

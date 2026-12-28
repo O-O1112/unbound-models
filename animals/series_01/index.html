@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Unbound 第八批｜動物模型庫（25 款）</title>
+<style>
+  :root {
+    --bg: #141714;
+    --panel: #1d221c;
+    --card: #242a23;
+    --line: #364034;
+    --text: #eaeee9;
+    --muted: #9aa697;
+    --accent: #e09f4c;
+    --accent-soft: #3f311f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  header { padding: 28px 32px 20px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: .02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 128px; }
+  .stat b { display: block; font-size: 18px; color: var(--accent); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 16px 32px; background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  button, input { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-size: 13px; }
+  button { cursor: pointer; }
+  button.active { background: var(--accent-soft); border-color: var(--accent); color: #f9dfb8; }
+  input { min-width: 200px; outline: none; }
+  .spacer { flex: 1; }
+  main { padding: 24px 32px 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #212620; }
+  .body { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .title { font-size: 16px; font-weight: 600; }
+  .badge { font-size: 11px; color: #f5d8ad; background: var(--accent-soft); border: 1px solid #5e4729; padding: 2px 8px; border-radius: 99px; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .links a { font-size: 11px; color: var(--text); text-decoration: none; background: #191d18; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; }
+  .links a:hover { border-color: var(--accent); }
+  .empty { padding: 48px; text-align: center; color: var(--muted); grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Project Unbound 第八批｜動物模型庫</h1>
+  <p class="sub">離線可瀏覽圖庫 · 含 5 大棲地生態 25 款原創動物模型（Blender 5.2 Cycles AgX、分件結構、三級 LOD 與碰撞盒）</p>
+  <div class="stats">
+    <div class="stat"><b>25</b><span>模型總數</span></div>
+    <div class="stat"><b>25,404</b><span>LOD0 總三角面</span></div>
+    <div class="stat"><b>15,054</b><span>LOD1 總三角面</span></div>
+    <div class="stat"><b>10,854</b><span>LOD2 總三角面 (-57.3%)</span></div>
+    <div class="stat"><b>100</b><span>獨立分件節點</span></div>
+    <div class="stat"><b>25</b><span>簡化碰撞盒</span></div>
+  </div>
+</header>
+<div class="controls">
+  <button class="cat active" data-cat="all">全部 (25)</button>
+  <button class="cat" data-cat="都市寵物">都市寵物</button><button class="cat" data-cat="飛鳥禽類">飛鳥禽類</button><button class="cat" data-cat="海洋水域">海洋水域</button><button class="cat" data-cat="森林野生">森林野生</button><button class="cat" data-cat="牧場動物">牧場動物</button>
+  <span class="spacer"></span>
+  <input id="search" type="search" placeholder="搜尋動物或編號...">
+  <button id="modeDay" class="active">日景</button>
+  <button id="modeNight">夜景</button>
+</div>
+<main id="grid"></main>
+<script>
+const ITEMS = [{"id": "01_DogShepherd", "name": "德國牧羊犬", "category": "都市寵物", "tris": [1352, 716, 464], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.284, 1.324, 0.875], "boxes": 1}, {"id": "02_DogGolden", "name": "黃金獵犬", "category": "都市寵物", "tris": [1272, 692, 472], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.3, 1.31, 0.797], "boxes": 1}, {"id": "03_DogShiba", "name": "柴犬", "category": "都市寵物", "tris": [1496, 772, 504], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.25, 0.817, 0.678], "boxes": 1}, {"id": "04_CatTabby", "name": "虎斑貓", "category": "都市寵物", "tris": [1464, 754, 494], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.176, 0.699, 0.562], "boxes": 1}, {"id": "05_CatBlack", "name": "黑貓", "category": "都市寵物", "tris": [1384, 734, 474], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.168, 0.706, 0.576], "boxes": 1}, {"id": "06_Pigeon", "name": "城市鴿子", "category": "飛鳥禽類", "tris": [400, 372, 296], "parts": ["Body", "Head", "Legs", "Tail", "Wings"], "bounds": [0.227, 0.5, 0.364], "boxes": 1}, {"id": "07_Seagull", "name": "海岸海鷗", "category": "飛鳥禽類", "tris": [400, 372, 296], "parts": ["Body", "Head", "Legs", "Tail", "Wings"], "bounds": [0.302, 0.666, 0.486], "boxes": 1}, {"id": "08_Crow", "name": "烏鴉", "category": "飛鳥禽類", "tris": [400, 372, 296], "parts": ["Body", "Head", "Legs", "Tail", "Wings"], "bounds": [0.277, 0.611, 0.445], "boxes": 1}, {"id": "09_Eagle", "name": "白頭海鷹", "category": "飛鳥禽類", "tris": [440, 412, 336], "parts": ["Body", "Head", "Tail", "Wings"], "bounds": [2.071, 1.055, 0.537], "boxes": 1}, {"id": "10_Duck", "name": "綠頭鴨", "category": "飛鳥禽類", "tris": [400, 372, 296], "parts": ["Body", "Head", "Legs", "Tail", "Wings"], "bounds": [0.302, 0.666, 0.486], "boxes": 1}, {"id": "11_Tuna", "name": "鮪魚", "category": "海洋水域", "tris": [700, 432, 356], "parts": ["Body", "Fins", "Tail"], "bounds": [0.454, 1.433, 0.42], "boxes": 1}, {"id": "12_Clownfish", "name": "小丑魚", "category": "海洋水域", "tris": [940, 672, 596], "parts": ["Body", "Fins", "Tail"], "bounds": [0.173, 0.419, 0.2], "boxes": 1}, {"id": "13_Shark", "name": "灰礁鯊", "category": "海洋水域", "tris": [700, 432, 356], "parts": ["Body", "Fins", "Tail"], "bounds": [0.874, 2.899, 0.808], "boxes": 1}, {"id": "14_SeaTurtle", "name": "海龜", "category": "海洋水域", "tris": [660, 392, 316], "parts": ["Flippers", "Head", "Shell"], "bounds": [1.411, 1.22, 0.35], "boxes": 1}, {"id": "15_Crab", "name": "沙灘螃蟹", "category": "海洋水域", "tris": [608, 496, 432], "parts": ["Body", "Claws", "Legs"], "bounds": [0.61, 0.405, 0.204], "boxes": 1}, {"id": "16_Deer", "name": "梅花公鹿", "category": "森林野生", "tris": [1488, 834, 606], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.612, 1.462, 1.86], "boxes": 1}, {"id": "17_Fox", "name": "赤狐", "category": "森林野生", "tris": [1432, 736, 484], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.21, 1.001, 0.658], "boxes": 1}, {"id": "18_Rabbit", "name": "野兔", "category": "森林野生", "tris": [1280, 682, 486], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.202, 0.492, 0.512], "boxes": 1}, {"id": "19_Boar", "name": "野豬", "category": "森林野生", "tris": [1392, 756, 504], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.5, 1.725, 0.962], "boxes": 1}, {"id": "20_Bear", "name": "棕熊", "category": "森林野生", "tris": [1200, 662, 466], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.68, 1.742, 1.253], "boxes": 1}, {"id": "21_Cow", "name": "乳牛", "category": "牧場動物", "tris": [1332, 752, 532], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.68, 2.196, 1.424], "boxes": 1}, {"id": "22_Pig", "name": "粉紅豬", "category": "牧場動物", "tris": [1272, 692, 472], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.5, 1.24, 0.791], "boxes": 1}, {"id": "23_Horse", "name": "駿馬", "category": "牧場動物", "tris": [1444, 766, 490], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.6, 2.409, 2.04], "boxes": 1}, {"id": "24_Chicken", "name": "公雞", "category": "牧場動物", "tris": [420, 392, 316], "parts": ["Body", "Head", "Legs", "Tail", "Wings"], "bounds": [0.302, 0.646, 0.529], "boxes": 1}, {"id": "25_Squirrel", "name": "松鼠", "category": "牧場動物", "tris": [1528, 790, 514], "parts": ["Body", "Head", "Legs", "Tail"], "bounds": [0.136, 0.451, 0.414], "boxes": 1}];
+let curCat = 'all';
+let curMode = 'Day';
+let query = '';
+const grid = document.getElementById('grid');
+function render() {
+  const list = ITEMS.filter(x =>
+    (curCat === 'all' || x.category === curCat) &&
+    (!query || x.name.includes(query) || x.id.toLowerCase().includes(query))
+  );
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">找不到符合條件的模型。</div>';
+    return;
+  }
+  grid.innerHTML = list.map(x => (
+    '<article class="card">' +
+    '<img src="' + x.id + '/' + curMode + '.png" alt="' + x.name + '" loading="lazy">' +
+    '<div class="body">' +
+    '<div class="row">' +
+    '<div class="title">' + x.id.slice(0,2) + '｜' + x.name + '</div>' +
+    '<span class="badge">' + x.category + '</span>' +
+    '</div>' +
+    '<div class="meta">' + x.id + ' · 尺寸 ' + x.bounds[0] + ' × ' + x.bounds[1] + ' × ' + x.bounds[2] + ' m</div>' +
+    '<div class="meta">三角面：' + x.tris[0].toLocaleString() + ' / ' + x.tris[1].toLocaleString() + ' / ' + x.tris[2].toLocaleString() + '</div>' +
+    '<div class="meta">分件：' + x.parts.join(', ') + ' · 碰撞盒：' + x.boxes + '</div>' +
+    '<div class="links">' +
+    '<a href="' + x.id + '/' + x.id + '.blend">.blend</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD0.glb">LOD0</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD1.glb">LOD1</a>' +
+    '<a href="' + x.id + '/' + x.id + '_LOD2.glb">LOD2</a>' +
+    '<a href="' + x.id + '/' + x.id + '_Collision.glb">COL</a>' +
+    '</div></div></article>'
+  )).join('');
+}
+document.querySelectorAll('.cat').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.cat').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  curCat = btn.dataset.cat;
+  render();
+});
+document.getElementById('search').oninput = e => { query = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('modeDay').onclick = () => {
+  curMode = 'Day';
+  document.getElementById('modeDay').classList.add('active');
+  document.getElementById('modeNight').classList.remove('active');
+  render();
+};
+document.getElementById('modeNight').onclick = () => {
+  curMode = 'Night';
+  document.getElementById('modeNight').classList.add('active');
+  document.getElementById('modeDay').classList.remove('active');
+  render();
+};
+render();
+</script>
+</body>
+</html>
